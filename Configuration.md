@@ -14,7 +14,7 @@ command-blacklist:
 - listchunks
 // Enables command blocking and iteration limits
 command-processor: false
-// If a selection must be within the player's current mask (command processor must be enabled)
+// If a selection must be within the players current mask (command processor must be enabled)
 require-selection-in-mask: false
 // Max number of iterations allowed to be applied to a brush
 max-iterations: 1000
