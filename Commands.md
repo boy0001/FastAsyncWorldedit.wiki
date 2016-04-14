@@ -1,3 +1,4 @@
+For normal WorldEdit commands: http://wiki.sk89q.com/wiki/WorldEdit/Reference
 ### WorldEdit bypass:
 As an admin to bypass area restrictions you can use "/wea".
 This will also bypass the entity and blockstate limiter.
