@@ -4,7 +4,7 @@ To reload fawe use the command: `/fawe`
 // These limits apply to anyone without fastmode/worldedit bypass enabled
 limits:
   // No permission is needed for the default. To grant someone a higher limit, give them fawe.limit.<group>
-  // If an edit exceeds these limits, it will cancel (completed up to it's current point)
+  // If an edit exceeds these limits, it will cancel (completed up to it''s current point)
   default:
     // Max number of block changes
     max-changes: 5000000
@@ -14,7 +14,7 @@ limits:
     max-iterations: 1000
     // Max allowed entities (e.g. cows)
     max-entities: 1337
-    // Number of times a change can fail (e.g. if the player can't access that region)
+    // Number of times a change can fail (e.g. if the player can''t access that region)
     max-fails: 50000000
     // Blockstates include Banner, Beacon, BrewingStand, Chest, CommandBlock, CreatureSpawner, Dispenser, Dropper, EndGateway, Furnace, Hopper, Jukebox, NoteBlock, Sign, Skull, Structure
     max-blockstates: 1337
