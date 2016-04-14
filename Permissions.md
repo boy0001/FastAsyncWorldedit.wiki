@@ -1,0 +1,22 @@
+# Permissions:
+### Admin permissions:
+ - `fawe.admin` (allow bypassing through /wea)
+ - `fawe.bypass` (automatically bypass worldedit restrictions)
+ - `fawe.fixlighting`
+ - `fawe.stream`
+ - `fawe.worldeditregion`
+ - `fawe.limit.<group>`
+
+### Region permissions:
+>FAWE by default is restricted to regions, this is useful for servers wanting to give ordinary players access to WorldEdit. If you want an admin to be able to WorldEdit anywhere, give them the `fawe.admin` permission.
+
+ - `fawe.factions`
+ - `fawe.plotsquared`
+ - `fawe.plotsquared.member` - Allows members (/plot add) to WorldEdit
+ - `fawe.griefprevention`
+ - `fawe.plotme`
+ - `fawe.preciousstones`
+ - `fawe.residence`
+ - `fawe.towny`
+ - `fawe.towny.*`
+ - `fawe.worldguard`
