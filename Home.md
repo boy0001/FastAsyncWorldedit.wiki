@@ -14,6 +14,8 @@
 https://github.com/boy0001/FastAsyncWorldedit/wiki/Configuration
 ##### Permissions
 https://github.com/boy0001/FastAsyncWorldedit/wiki/Permissions
+##### Commands
+https://github.com/boy0001/FastAsyncWorldedit/wiki/Commands
 
 #### How fast is it?
 It varies depending on what you are doing. The block placer probably has an upwards limit of around 20,000,000 blocks per second (bps) if you ignore preprocessing, have the area already loaded, and have 65536 changes per chunk.
