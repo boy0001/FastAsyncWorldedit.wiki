@@ -1,5 +1,6 @@
-Here's a documented config.yml
+FAWE doesn't need any configuration to work well, however there are some options you can enabled or tweak:
 To reload fawe use the command: `/fawe`
+
 ```YML
 // These limits apply to anyone without fastmode/worldedit bypass enabled
 limits:
