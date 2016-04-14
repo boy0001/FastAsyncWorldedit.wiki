@@ -1,3 +1,4 @@
+For normal WorldEdit perms: http://wiki.sk89q.com/wiki/WorldEdit/Reference
 # Permissions:
 ### Admin permissions:
  - `fawe.admin` (allow bypassing through /wea)
