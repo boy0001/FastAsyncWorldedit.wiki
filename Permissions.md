@@ -3,11 +3,13 @@ For normal WorldEdit perms: http://wiki.sk89q.com/wiki/WorldEdit/Permissions
 ### Admin permissions:
  - `fawe.admin` (allow bypassing through /wea)
  - `fawe.bypass` (automatically bypass worldedit restrictions)
- - `fawe.fixlighting`
- - `fawe.stream`
- - `fawe.worldeditregion`
- - `fawe.limit.<group>`
+ - `fawe.fixlighting` (access to `//fixlighting`)
+ - `fawe.stream` (Access to `//stream`)
+ - `worldedit.fast` (Access to `//fast`)
 
+### User permissions:
+ - `fawe.limit.<group>` (Grants the user the specific limit)
+ - `fawe.worldeditregion` (Access to //wrg`)
 ### Region permissions:
 >FAWE by default is restricted to regions, this is useful for servers wanting to give ordinary players access to WorldEdit. If you want an admin to be able to WorldEdit anywhere, give them the `fawe.admin` permission.
 
