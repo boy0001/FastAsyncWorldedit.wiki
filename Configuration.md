@@ -63,6 +63,14 @@ queue:
   # FAWE is most efficient when edits have finished preprocessing, but larger edits may use too much memory to let them finish
   target-size: 64
 
-# If all lighting should be fixed in a chunk that is edited
-fix-all-lighting: true
+extent:
+  # Don't bug console when these plugins slow down WorldEdit operations
+  allowed-plugins:
+  - CoreProtect
+
+lighting:
+  # If chunk lighting should be done asynchronously
+  async: true
+  # If all lighting should be fixed in a chunk that is edited
+  fix-all: true
 ```
