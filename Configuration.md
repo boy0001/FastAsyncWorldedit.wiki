@@ -44,12 +44,15 @@ command-blacklist:
 history:
   # Should history be saved on disk (frees up a lot of memory and persists restarts)
   use-disk: false
+  # Delete history on disk after 7 days
+  delete-after-days: 7
   # The buffer size used for the default history compression
   buffer-size: 531441
   # Should further compression be enabled? (Slower but can save a lot of memory)
   compress: false
-  # The time in milliseconds to wait for a chunk to load for command preprocessing (50ms = 1 server tick)
-  chunk-wait-ms: 0
+  # The time in milliseconds to wait for a chunk to load for command preprocessing (50ms = 1 server tick, 0 = Fastest)
+  # Actions which require loaded chunks (e.g. copy) which do not load in time will use the last chunk as filler.
+  chunk-wait-ms: 100
 
 # Configure the block placement queue
 queue:
