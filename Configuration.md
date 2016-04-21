@@ -22,6 +22,7 @@ limits:
 
 # If region restrictions should be enabled (e.g. PlotSquared)
 # To be allowed to WorldEdit in a region users need fawe.<plugin>
+# See the Permissions page for supported region plugins.
 region-restrictions: true
 
 # The maximum used memory before fawe starts cancelling non-admin edits.
@@ -50,12 +51,20 @@ history:
   buffer-size: 531441
   # Should further compression be enabled? (Slower but can save a lot of memory)
   compress: false
+
   # The maximum time in milliseconds to wait for a chunk to load for an edit.
-  # (50ms = 1 server tick, 0 = Fastest).
-  # The default value of 100 should be safe for most cases.
+  #  (50ms = 1 server tick, 0 = Fastest). The default value of 100 should be safe for most cases.
+  #
   # Actions which require loaded chunks (e.g. copy) which do not load in time 
   #  will use the last chunk as filler, which may appear as bands of duplicated blocks.
-  # If that happens, use a larger value to give more time for chunks to load.
+  # Actions usually wait about 25-50ms for the chunk to load, more if the server is lagging.
+  # A value of 100ms does not force it to wait 100ms if the chunk loads in 10ms.
+  #
+  # This value is a timeout in case a chunk is never going to load (for whatever odd reason).
+  # If the action times out, the operation continues by using the previous chunk as filler,
+  #  and displaying an error message.  In this case, either copy a smaller section,
+  #  or increase chunk-wait-ms.
+  # A value of 0 is faster simply because it doesn't bother loading the chunks or waiting.
   chunk-wait-ms: 100
 
 # Configure the block placement queue
