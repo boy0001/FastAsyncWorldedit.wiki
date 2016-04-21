@@ -6,6 +6,9 @@ For normal WorldEdit perms: http://wiki.sk89q.com/wiki/WorldEdit/Permissions
  - `fawe.fixlighting` (access to `//fixlighting`)
  - `fawe.stream` (Access to `//stream`)
  - `worldedit.fast` (Access to `//fast`)
+ - `fawe.rollback` (Access to `//rb`)
+ - `fawe.rollback.deep` (Unrestricted rollback lookups)
+ - `fawe.rollback.perform` (Allows performing a rollback after doing a lookup)
 
 ### User permissions:
  - `fawe.limit.<group>` (Grants the user the specific limit)
