@@ -1,9 +1,9 @@
 For normal WorldEdit commands: http://wiki.sk89q.com/wiki/WorldEdit/Reference
 ### Reload Plugin / Config:
-To reload FAWE use the command:  /fawe 
+To reload FAWE use the command:  **/fawe** 
 
 ### WorldEdit bypass:
-As an admin to bypass area restrictions you can use "/wea".
+As an admin to bypass area restrictions you can use "**/wea**".
 This will also bypass the entity and blockstate limiter.
 
 ##### Permissions
@@ -11,7 +11,7 @@ This will also bypass the entity and blockstate limiter.
  - `fawe.bypass` To always have bypass enabled
 
 ### Fastmode:
-As an admin you can use "//fast"
+As an admin you can use "**//fast**"
 It will bypass block logging, history, masking and low memory restrictions.
 Removing this overhead reduces memory usage, improves speed and is useful when doing large edits.
 
@@ -19,20 +19,20 @@ Removing this overhead reduces memory usage, improves speed and is useful when d
  - `worldedit.fast`
 
 ### Schematic streaming:
-Usage: "//stream <file>"
+Usage: "**//stream <file>**"
 This will bypass area restrictions, clipboard, block logging blockstate/entity limits. Blocks will be placed directly into the world.
 
 ##### Permission
  - fawe.stream
 
 ### Fix lighting:
-To fix the lighting in an area use "//fixlighting"
+To fix the lighting in an area use "**//fixlighting**"
 This is an admin command and bypasses area restrictions
 
 ##### Permission
  - fawe.fixlighting
 
 ### Region select:
-This will select your current WorldEdit region: "//wrg". Useful if e.g. you want to select the plot you are in.
+This will select your current WorldEdit region: "**//wrg**". Useful if e.g. you want to select the plot you are in.
 ##### Permission
  - fawe.worldeditregion
