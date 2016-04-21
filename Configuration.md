@@ -4,7 +4,8 @@ To reload fawe use the command: `/fawe`
 ```YML
 # These limits apply to anyone without fastmode/worldedit bypass enabled
 limits:
-  # No permission is needed for the default. To grant someone a higher limit, give them fawe.limit.<group>
+  # No permission is needed for the default.
+  # To grant someone a higher limit, give them fawe.limit.<group>
   # If an edit exceeds these limits, it will cancel (completed up to it''s current point)
   default:
     # Max number of block changes
@@ -17,7 +18,9 @@ limits:
     max-entities: 1337
     # Number of times a change can fail (e.g. if the player can''t access that region)
     max-fails: 50000000
-    # Blockstates include Banner, Beacon, BrewingStand, Chest, CommandBlock, CreatureSpawner, Dispenser, Dropper, EndGateway, Furnace, Hopper, Jukebox, NoteBlock, Sign, Skull, Structure
+    # Blockstates include Banner, Beacon, BrewingStand, Chest, CommandBlock, 
+    #  CreatureSpawner, Dispenser, Dropper, EndGateway, Furnace, Hopper, Jukebox, 
+    #  NoteBlock, Sign, Skull, Structure
     max-blockstates: 1337
 
 # If region restrictions should be enabled (e.g. PlotSquared)
@@ -30,7 +33,8 @@ max-memory-percent: 95
 # If fawe should try to prevent server crashes
 crash-mitigation: true
 
-# The command processor disables commands and can print some feedback to a user about why their edit failed
+# The command processor disables commands and can print some feedback to a user 
+#  about why their edit failed.
 command-processor: false
 require-selection-in-mask: false
 command-blacklist:
@@ -53,7 +57,8 @@ history:
   compress: false
 
   # The maximum time in milliseconds to wait for a chunk to load for an edit.
-  #  (50ms = 1 server tick, 0 = Fastest). The default value of 100 should be safe for most cases.
+  #  (50ms = 1 server tick, 0 = Fastest).
+  #  The default value of 100 should be safe for most cases.
   #
   # Actions which require loaded chunks (e.g. copy) which do not load in time 
   #  will use the last chunk as filler, which may appear as bands of duplicated blocks.
@@ -71,12 +76,15 @@ history:
 queue:
   # Increase or decrease queue intensity (0 = balance of performance / stability)
   extra-time-ms: 0
-  # The time the queue can be idle before it is forced to start on edits which are still in the preprocessing stage
+  # The time the queue can be idle before it is forced to start on edits which 
+  #  are still in the preprocessing stage.
   max-wait-ms: 1000
-  # Discard edits which have been idle for a certain amount of time (e.g. a plugin creates an EditSession but never does anything with it)
+  # Discard edits which have been idle for a certain amount of time (e.g. a plugin creates
+  #  an EditSession but never does anything with it).
   discard-after-ms: 60000
-  # If the global queue is above the target size, it will begin on edits still in the preprocessing stage
-  # FAWE is most efficient when edits have finished preprocessing, but larger edits may use too much memory to let them finish
+  # If the global queue is above the target size, it will begin on edits still in the
+  #  preprocessing stage.  FAWE is most efficient when edits have finished preprocessing,
+  #  but larger edits may use too much memory to let them finish.
   target-size: 64
 
 extent:
