@@ -18,6 +18,25 @@ Removing this overhead reduces memory usage, improves speed and is useful when d
 ##### Permission
  - `worldedit.fast`
 
+### Rollback
+Perform lookups and execute rollbacks using the edits saved to disk. 
+
+Syntax:
+> `//rb info u:<user> r:<radius> t:<time>` (at least one argument is required)
+
+Example
+> `//rb info r:30 u:Empire92 t:3d5h`
+
+Performing a rollback is done after a lookup using
+> //rb undo`
+
+![](http://i.imgur.com/WAX8XU8.png)
+
+##### Permissions
+ - `fawe.rollback`
+ - `fawe.rollback.deep`
+ - `fawe.rollback.perform`
+
 ### Schematic streaming:
 Usage: "**//stream <file>**"
 This will bypass area restrictions, clipboard, block logging blockstate/entity limits. Blocks will be placed directly into the world.
