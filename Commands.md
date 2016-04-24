@@ -37,6 +37,12 @@ Performing a rollback is done after a lookup using
  - `fawe.rollback.deep`
  - `fawe.rollback.perform`
 
+### Edit cancellation
+Usage `//cancel`
+This will cancel your current edit
+##### Permission
+ - `fawe.cancel`
+
 ### Schematic streaming:
 Usage: "**//stream <file>**"
 This will bypass area restrictions, clipboard, block logging blockstate/entity limits. Blocks will be placed directly into the world.
