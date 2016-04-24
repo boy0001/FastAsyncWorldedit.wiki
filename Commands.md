@@ -11,8 +11,7 @@ This will also bypass the entity and blockstate limiter.
  - `fawe.bypass` - To always have bypass enabled
 
 ### Fastmode:
-As an admin you can use "**//fast**"
-It will bypass block logging, history, masking and low memory restrictions.
+As an admin you can use "**//fast**" to bypass block logging, history, masking and low memory restrictions.
 Removing this overhead reduces memory usage, improves speed and is useful when doing large edits.
 
 ##### Permission
