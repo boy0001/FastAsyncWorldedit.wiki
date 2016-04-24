@@ -1,7 +1,7 @@
 For normal WorldEdit perms: http://wiki.sk89q.com/wiki/WorldEdit/Permissions
 # Permissions:
 ### Admin permissions:
- - `fawe.admin` (allow bypassing through '/wea' command)
+ - `fawe.admin` (allow bypassing through `/wea` command)
  - `fawe.bypass` (automatically bypass worldedit restrictions)
  - `fawe.fixlighting` (access to `//fixlighting`)
  - `fawe.stream` (Access to `//stream`)
@@ -12,14 +12,14 @@ For normal WorldEdit perms: http://wiki.sk89q.com/wiki/WorldEdit/Permissions
 
 ### User permissions:
  - `fawe.limit.<limitgroup>` (Grants the user the specific group of limits.)
- - `fawe.worldeditregion` (Access to '//wrg` command)
+ - `fawe.worldeditregion` (Access to `//wrg` command)
 
 ### Region permissions:
->FAWE by default is restricted to regions, this is useful for servers wanting to give ordinary players access to WorldEdit.  Set config setting 'region-restrictions' true to enable region restrictions.  If you want an admin to be able to WorldEdit anywhere using '//wea' command, give them the `fawe.admin` permission.
+>FAWE by default is restricted to regions, this is useful for servers wanting to give ordinary players access to WorldEdit.  To enable region restrictions, set config setting `region-restrictions` true, and give players the appropriate region permission.  If you want an admin to be able to WorldEdit anywhere using `//wea` command, give them the `fawe.admin` permission.
 
  - `fawe.factions`
  - `fawe.plotsquared`
- - `fawe.plotsquared.member` - Allows members (/plot add) to WorldEdit
+ - `fawe.plotsquared.member` - Allows members (`/plot add`) to WorldEdit
  - `fawe.griefprevention`
  - `fawe.plotme`
  - `fawe.preciousstones`
