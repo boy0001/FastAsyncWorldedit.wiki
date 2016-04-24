@@ -37,28 +37,25 @@ Performing a rollback is done after a lookup using
  - `fawe.rollback.perform`
 
 ### Edit cancellation
-Usage: "**//cancel**"
-This will cancel your current edit
+Usage: "**//cancel**".  This will cancel your current edit.
 
 ##### Permission
  - `fawe.cancel`
 
 ### Schematic streaming:
-Usage: "**//stream <file>**"
-This will bypass area restrictions, clipboard, block logging blockstate/entity limits. Blocks will be placed directly into the world.
+Usage: "**//stream <file>**".  This will bypass area restrictions, clipboard, block logging blockstate/entity limits. Blocks will be placed directly into the world.
 
 ##### Permission
  - `fawe.stream`
 
 ### Fix lighting:
-To fix the lighting in an area use "**//fixlighting**"
-This is an admin command and bypasses area restrictions
+To fix the lighting in an area use "**//fixlighting**".  This is an admin command and bypasses area restrictions.
 
 ##### Permission
  - `fawe.fixlighting`
 
 ### Region select:
-To select your current WorldEdit region, use "**//wrg**" if region restrictions are enabled in the config file and the user has the appropriate `**fawe.<plugin>**` permission.  Selects the region you are standing in if you have build access to the region and your feet are inside the region (ie, not just on top).  Useful if e.g. you want to select the plot you are in.
+To select your current WorldEdit region, use "**//wrg**", (if region restrictions are enabled in the config file and the user has the appropriate `**fawe.<plugin>**` permission).  Selects the region you are standing in if you have build access to the region and your feet are inside the region (ie, not just on top).  Useful if e.g. you want to select the plot you are in.
 
 ##### Permission
  - `fawe.worldeditregion`
