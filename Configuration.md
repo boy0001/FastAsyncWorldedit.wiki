@@ -1,16 +1,19 @@
-FAWE doesn't need any configuration to work well, however there are some options you can enabled or tweak:
+FAWE doesn't need any configuration to work well, however there are some options you can enable or tweak:
 To reload fawe use the command: `/fawe`
 
 ```YML
-# These limits apply to anyone without fastmode/worldedit bypass enabled
+# These limits only apply to anyone without fastmode/worldedit bypass enabled.
+# Edits that exceed these limits will complete up to the limit, then cancel.
 limits:
-  # No permission is needed for the default.
-  # To grant someone a higher limit, give them fawe.limit.<group>
-  # If an edit exceeds these limits, it will cancel (completed up to it''s current point)
+  # The "default" group of limits for those without a specific limit permission.  
+  # To grant someone different limits, copy the default limits group
+  # and give it a different name (e.g. newbie). Then give the user the limit 
+  # permission node with that limit name (e.g. fawe.limit.newbie  )
   default:
-    # Max number of block changes
+    # Max number of block changes (e.g. by //copy).
     max-changes: 5000000
-    # Number of times WorldEdit can check the block at a location
+    # Max number of blocks checked (e.g. by //count that does not change blocks.)
+    # A good value might be setting to the same as max-blocks.
     max-checks: 5000000
     # Allowed brush iterations
     max-iterations: 1000
@@ -22,13 +25,23 @@ limits:
     #  CreatureSpawner, Dispenser, Dropper, EndGateway, Furnace, Hopper, Jukebox, 
     #  NoteBlock, Sign, Skull, Structure
     max-blockstates: 1337
+  # Example "newbie" limit group.
+  #newbie:
+  #  max-changes: 10000
+  #  max-checks: 10000
+  #  max-iterations: 1000
+  #  max-entities: 1337
+  #  max-fails: 0
+  #  max-blockstates: 1337
 
-# If region restrictions should be enabled (e.g. PlotSquared)
-# To be allowed to WorldEdit in a region users need fawe.<plugin>
+# If region restrictions should be enabled (e.g. PlotSquared).
+# To be allowed to WorldEdit in a region, users need fawe.<plugin> permission.
 # See the Permissions page for supported region plugins.
 region-restrictions: true
 
-# The maximum used memory before fawe starts cancelling non-admin edits.
+# FAWE will start cancelling non-admin edits if used-memory % exceeds
+#  this value.  Effects anyone who doesn't have bypass enabled
+#  (e.g.  /wea , or fastmode //fast , or fawe.bypass permission ).
 max-memory-percent: 95
 # If fawe should try to prevent server crashes
 crash-mitigation: true
@@ -36,6 +49,11 @@ crash-mitigation: true
 # The command processor disables commands and can print some feedback to a user 
 #  about why their edit failed.
 command-processor: false
+# With the following setting true, If region restrictions are enabled for a user
+#  (region-restrictions=true AND user has appropriate fawe.<plugin> permission
+#  AND region bypass is not enabled), then both pos1 and pos2 of the WorldEdit 
+#  selection must be inside a region they can build in, otherwise they will
+#  get an error msg.
 require-selection-in-mask: false
 command-blacklist:
 - cs
@@ -78,6 +96,9 @@ queue:
   extra-time-ms: 0
   # The time the queue can be idle before it is forced to start on edits which 
   #  are still in the preprocessing stage.
+  # Should not need to change this.  Increasing it (positive value) too high 
+  #  will probably cause the server to freeze, and decreasing it (negative value)
+  #  may reduce load on the server but should not be necessary.
   max-wait-ms: 1000
   # Discard edits which have been idle for a certain amount of time (e.g. a plugin creates
   #  an EditSession but never does anything with it).
