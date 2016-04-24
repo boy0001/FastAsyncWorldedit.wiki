@@ -5,7 +5,7 @@ To reload fawe use the command: `/fawe`
 # These limits only apply to anyone without fastmode/worldedit bypass enabled.
 # Edits that exceed these limits will complete up to the limit, then cancel.
 limits:
-  # The "default" group of limits for those without a specific limit permission.  
+  # The "default" limit group affects those without a specific limit permission.  
   # To grant someone different limits, copy the default limits group
   # and give it a different name (e.g. newbie). Then give the user the limit 
   # permission node with that limit name (e.g. fawe.limit.newbie  )
