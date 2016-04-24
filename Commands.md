@@ -1,17 +1,17 @@
 For normal WorldEdit commands: http://wiki.sk89q.com/wiki/WorldEdit/Reference
 ### Reload Plugin / Config:
-To reload FAWE use the command:  `**/fawe**` 
+To reload FAWE use the command:  "**/fawe**" 
 
 ### WorldEdit Anywhere (bypass region restrictions):
-As an admin you can bypass area restrictions using `**/wea**`.
+As an admin you can bypass area restrictions using "**/wea**".
 This will also bypass the entity and blockstate limiter.
 
 ##### Permissions
- - `fawe.admin`  - Access to the `**/wea**` command
+ - `fawe.admin`  - Access to the "**/wea**" command
  - `fawe.bypass` - To always have bypass enabled
 
 ### Fastmode:
-As an admin you can use `**//fast**`
+As an admin you can use "**//fast**"
 It will bypass block logging, history, masking and low memory restrictions.
 Removing this overhead reduces memory usage, improves speed and is useful when doing large edits.
 
@@ -38,8 +38,9 @@ Performing a rollback is done after a lookup using
  - `fawe.rollback.perform`
 
 ### Edit cancellation
-Usage `//cancel`
+Usage: "**//cancel**"
 This will cancel your current edit
+
 ##### Permission
  - `fawe.cancel`
 
@@ -48,17 +49,17 @@ Usage: "**//stream <file>**"
 This will bypass area restrictions, clipboard, block logging blockstate/entity limits. Blocks will be placed directly into the world.
 
 ##### Permission
- - fawe.stream
+ - `fawe.stream`
 
 ### Fix lighting:
 To fix the lighting in an area use "**//fixlighting**"
 This is an admin command and bypasses area restrictions
 
 ##### Permission
- - fawe.fixlighting
+ - `fawe.fixlighting`
 
 ### Region select:
 To select your current WorldEdit region, use "**//wrg**" if region restrictions are enabled in the config file and the user has the appropriate `**fawe.<plugin>**` permission.  Selects the region you are standing in if you have build access to the region and your feet are inside the region (ie, not just on top).  Useful if e.g. you want to select the plot you are in.
 
 ##### Permission
- - fawe.worldeditregion
+ - `fawe.worldeditregion`
