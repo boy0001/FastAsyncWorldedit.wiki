@@ -55,7 +55,7 @@ To fix the lighting in an area use "**//fixlighting**".  This is an admin comman
  - `fawe.fixlighting`
 
 ### Region select:
-To select your current WorldEdit region, use "**//wrg**", (if region restrictions are enabled in the config file and the user has the appropriate `**fawe.<plugin>**` permission).  Selects the region you are standing in if you have build access to the region and your feet are inside the region (ie, not just on top).  Useful if e.g. you want to select the plot you are in.
+To select your current WorldEdit region, use "**//wrg**", (if region restrictions are enabled in the config file and the user has the appropriate `fawe.<plugin>` permission).  Selects the region you are standing in if you have build access to the region and your feet are inside the region (ie, not just on top).  Useful if e.g. you want to select the plot you are in.
 
 ##### Permission
  - `fawe.worldeditregion`
