@@ -1,17 +1,17 @@
 For normal WorldEdit commands: http://wiki.sk89q.com/wiki/WorldEdit/Reference
 ### Reload Plugin / Config:
-To reload FAWE use the command:  **/fawe** 
+To reload FAWE use the command:  `**/fawe**` 
 
-### WorldEdit bypass:
-As an admin to bypass area restrictions you can use "**/wea**".
+### WorldEdit Anywhere (bypass region restrictions):
+As an admin you can bypass area restrictions using `**/wea**`.
 This will also bypass the entity and blockstate limiter.
 
 ##### Permissions
- - `fawe.admin` - Access to the command
- - `fawe.bypass` To always have bypass enabled
+ - `fawe.admin`  - Access to the `**/wea**` command
+ - `fawe.bypass` - To always have bypass enabled
 
 ### Fastmode:
-As an admin you can use "**//fast**"
+As an admin you can use `**//fast**`
 It will bypass block logging, history, masking and low memory restrictions.
 Removing this overhead reduces memory usage, improves speed and is useful when doing large edits.
 
@@ -58,6 +58,7 @@ This is an admin command and bypasses area restrictions
  - fawe.fixlighting
 
 ### Region select:
-This will select your current WorldEdit region: "**//wrg**". Useful if e.g. you want to select the plot you are in.
+To select your current WorldEdit region, use "**//wrg**" if region restrictions are enabled in the config file and the user has the appropriate `**fawe.<plugin>**` permission.  Selects the region you are standing in if you have build access to the region and your feet are inside the region (ie, not just on top).  Useful if e.g. you want to select the plot you are in.
+
 ##### Permission
  - fawe.worldeditregion
