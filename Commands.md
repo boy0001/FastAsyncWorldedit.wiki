@@ -42,12 +42,6 @@ Usage: "**//cancel**".  This will cancel your current edit.
 ##### Permission
  - `fawe.cancel`
 
-### Schematic streaming:
-Usage: "**//stream <file>**".  This will bypass area restrictions, clipboard, block logging blockstate/entity limits. Blocks will be placed directly into the world.
-
-##### Permission
- - `fawe.stream`
-
 ### Fix lighting:
 To fix the lighting in an area use "**//fixlighting**".  This is an admin command and bypasses area restrictions.
 
@@ -59,3 +53,16 @@ To select your current WorldEdit region, use "**//wrg**", (if region restriction
 
 ##### Permission
  - `fawe.worldeditregion`
+
+### Lazy Copy
+Lazily copy an area. It will be copied later when you perform an action with your clipboard such as pasting.
+Usage: `//lazycopy`
+
+##### Permission
+ - `worldedit.clipboard.lazycopy`
+
+### Schematic streaming:
+Usage: "**//stream <file>**".  This will bypass area restrictions, clipboard, block logging blockstate/entity limits. Blocks will be placed directly into the world.
+
+##### Permission
+ - `fawe.stream`
