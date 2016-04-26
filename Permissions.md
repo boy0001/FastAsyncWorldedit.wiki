@@ -13,6 +13,7 @@ For normal WorldEdit perms: http://wiki.sk89q.com/wiki/WorldEdit/Permissions
 ### User permissions:
  - `fawe.limit.<limitgroup>` (Grants the user the specific group of limits.)
  - `fawe.worldeditregion` (Access to `//wrg` command)
+ - `worldedit.clipboard.lazycopy` (Access to //lazycopy)
 
 ### Region permissions:
 >FAWE by default is restricted to regions, this is useful for servers wanting to give ordinary players access to WorldEdit.  To enable region restrictions, set config setting `region-restrictions` true, and give players the appropriate region permission.  If you want an admin to be able to WorldEdit anywhere using `//wea` command, give them the `fawe.admin` permission.
