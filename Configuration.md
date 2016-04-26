@@ -90,6 +90,14 @@ history:
   # A value of 0 is faster simply because it doesn't bother loading the chunks or waiting.
   chunk-wait-ms: 100
 
+# Configure WorldEdit clipboard
+clipboard:
+  # If the clipboard should be stored on disk instead of memory
+  use-disk: false
+  # Delete the clipboard on disk after 7 days
+  delete-after-days: 7
+
+
 # Configure the block placement queue
 queue:
   # Increase or decrease queue intensity (0 = balance of performance / stability)
