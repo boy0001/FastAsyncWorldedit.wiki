@@ -62,7 +62,7 @@ Usage: `//lazycopy`
  - `worldedit.clipboard.lazycopy`
 
 ### Heightmap brush
-`//brush height [radius] [file] [rotation] [yscale]`
+`//brush height <radius> [filename.png|#clipboard|null] [rotation] [yscale]`
  - If a file isn't specified, a cone heightmap is used. 
  - The default radius is 5.
  - Put your heightmap files in `FastAsyncWorldEdit/heightmap`. 
