@@ -38,8 +38,6 @@ FAWE always places blocks from the Completed local queues first.  AND, the list 
 
 The global queue links to local queues for edits in progress.  (Internally this is implemented as two queues – one for the local queues that are completed, the other for local queues that are incomplete.)  
 
-Local queues are prioritized in the global queue by insertion order.
-
 ### Efficiency Improvements
 
 FAWE also tries to improve efficiency by placing blocks from Incomplete queues when there are no completed queues ready.
