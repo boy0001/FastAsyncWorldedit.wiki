@@ -42,7 +42,7 @@ The global queue links to local queues for edits in progress.  (Internally this 
 
 FAWE also tries to improve efficiency by placing blocks from Incomplete queues when there are no completed queues ready.
 
-**target–size**  
+* **target–size**  
 
 FAWE uses **target–size** to regulate placing blocks from incomplete queues and also to ensure that there is a reasonable likelihood that the blocks to be placed are stable and not likely to be changed again.  
 
@@ -60,7 +60,7 @@ Reducing **target–size** may reduce performance for operations like //smooth a
 
 Increasing **target–size** is probably not helpful since most related changes occur in less than 64 chunks processing time.  ALSO if set very large, it would reduce FAWE’s ability to recover from very large edits that would potentially run the server out of memory.  
 
-**max–wait–ms**  
+* **max–wait–ms**  
 
 FAWE is most efficient when placing blocks from edits that have finished processing.  However, waiting till completion wastes time and fills memory, therefore, this setting is used to try to keep dispatching blocks from the global queue rather than letting it sit idle while edits haven’t finished but blocks are available to place.  
 
