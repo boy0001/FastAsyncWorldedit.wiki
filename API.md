@@ -142,4 +142,5 @@ Where `editSession` is what you are undoing.
 ```Java
 EditSession newEditSession = WorldEdit.getInstance().getEditSessionFactory().getEditSession(editSession.getWorld(), -1, null, null);
 editSession.undo(newEditSession);
+editSession.flushQueue();
 ```
