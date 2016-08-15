@@ -12,3 +12,8 @@ Relevant methods
  - relightSky(int x, int y, int z)
  - setSkyLight(int x, int y, int z, int value)
  - setBlockLight(int x, int y, int z, int value)
+
+Relevant classes:
+ - [FaweQueue](https://github.com/boy0001/FastAsyncWorldedit/blob/master/core/src/main/java/com/boydti/fawe/object/FaweQueue.java)
+ - [MappedFaweQueue](https://github.com/boy0001/FastAsyncWorldedit/blob/master/core/src/main/java/com/boydti/fawe/example/MappedFaweQueue.java)
+ - [NMSMappedFaweQueue](https://github.com/boy0001/FastAsyncWorldedit/blob/master/core/src/main/java/com/boydti/fawe/example/NMSMappedFaweQueue.java)
