@@ -8,5 +8,5 @@ editSession.flushQueue();
 
 // If you have FAWE you could instead use this:
 boolean allowUndo = true;
-EditSession editSession = SCHEMATIC.load(file).paste(world, position, allowUndo, !noAir, (Transform) null);
+EditSession editSession = ClipboardFormat.SCHEMATIC.load(file).paste(world, position, allowUndo, !noAir, (Transform) null);
 ```
