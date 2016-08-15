@@ -22,4 +22,4 @@ Source: https://github.com/boy0001/FastAsyncWorldedit/tree/master/bukkit0/src/ma
 
 ### Notes on async performance
 Some methods will perform slower when used async, see here for a solution:
-https://github.com/boy0001/FastAsyncWorldedit/wiki/Switching-to-the-main-thread
+https://github.com/boy0001/FastAsyncWorldedit/wiki/Fawe-TaskManager#sync-task
