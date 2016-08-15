@@ -2,6 +2,7 @@ The AsyncWorld implements the Bukkit World interface and allows you to asynchron
  - Most objects obtained from an instance can be used async (location, block, chunk etc.)
  - Only block and biome manipulation is optimized for the queue
  - Other operations will be slower when used async
+ - You can use `AsyncWorld.create(...)` to load a world async
 
 ```Java
 TaskManager.IMP.async(new Runnable() {
