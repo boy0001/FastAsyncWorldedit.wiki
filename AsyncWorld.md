@@ -7,6 +7,7 @@ The AsyncWorld implements the Bukkit World interface and allows you to asynchron
 TaskManager.IMP.async(new Runnable() {
     @Override
     public void run() {
+        // Create or load a world async with the provided WorldCreator settings
         AsyncWorld world = AsyncWorld.create(new WorldCreator("MyWorld"));
         // AsyncWorld world = AsyncWorld.wrap(bukkitWorld); // Or wrap existing world
         Block block = world.getBlockAt(0, 0, 0);
