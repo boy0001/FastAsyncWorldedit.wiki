@@ -25,6 +25,7 @@ That said, the FAWE API offers additional functionality not already available in
 ### NBT and Formats
  - [Schematic pasting](https://github.com/boy0001/FastAsyncWorldedit/wiki/Pasting-a-schematic)
  - [NBT stream API](https://github.com/boy0001/FastAsyncWorldedit/wiki/NBT-stream-API)
+ - [Custom clipboards](https://github.com/boy0001/FastAsyncWorldedit/wiki/Clipboard-API)
 
 ### NMS abstraction
  - [Light API](https://github.com/boy0001/FastAsyncWorldedit/wiki/Light-API)
