@@ -49,7 +49,6 @@ queue.filterWorld(new MCAFilter() {
 # Deleting chunks outside a radius
 ```Java
 MCAQueue queue = new MCAQueue(worldName, root, true);
-final LongAdder changes = new LongAdder();
 
 final int radius = 4000;
 final int radiusSquared = radius * radius;
