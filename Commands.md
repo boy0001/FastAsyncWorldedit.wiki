@@ -1,78 +1,74 @@
-For normal WorldEdit commands: http://wiki.sk89q.com/wiki/WorldEdit/Reference
-### Reload Plugin / Config:
-To reload FAWE use the command:  "**/fawe**" 
+# Anvil commands
+These commands operate on entire worlds.
+ - The world should not be in use when performing these (unload the world)
+ 
+#### `//countall <world> <blocks>`
+Perm: `worldedit.anvil.countall`    
+Desc: Count all the blocks in a world
+#### `//replaceAll <world> [from-blocks] <to-blocks>` 
+Perm: `worldedit.anvil.replaceall`    
+Desc: Replace all blocks in a world
+#### `//replaceAllPattern <world> [from-blocks] <to-pattern>` 
+Perm: `worldedit.anvil.replaceall`    
+Desc: Replace All blocks in a world that match `[from]` with a specified pattern
 
-### WorldEdit Anywhere (bypass region restrictions):
-As an admin you can bypass area restrictions using "**/wea**".
-This will also bypass the entity and blockstate limiter.
+# General commands
+#### `//fast` 
+Perm: `worldedit.fast`    
+Desc: Toggles WorldEdit undo
+#### `//wea` 
+Perm: `fawe.admin
+Always Bypass Perm: `fawe.bypass
+#### `//fawe [reload|version|threads|debugpaste]`: 
+Perm: `fawe.reload`
 
-##### Permissions
- - `fawe.admin`  - Access to the "**/wea**" command
- - `fawe.bypass` - To always have bypass enabled
+# Region commands
+#### `//fixlighting` 
+Perm: `worldedit.light.fix`    
+Desc: Fix light in a selection
+#### `//removelighting` 
+Perm: `worldedit.light.remove `    
+Desc: Remove light in a selection
+#### `//setblocklight <value>` 
+Perm: `worldedit.light.set`    
+Desc: Set the block light in a selection
+#### `//setskylight <value>` 
+Perm: `worldedit.light.set`    
+Desc: Set the sky light in a selection
 
-### Fastmode:
-As an admin you can use "**//fast**" to bypass block logging, history, masking and low memory restrictions.
-Removing this overhead reduces memory usage, improves speed and is useful when doing large edits.
+# Navigation commands
+#### `//jumpto [world,x,y,z]` 
+Perm: `worldedit.navigation.jumpto.command`    
+Desc: Jumpt to a position
 
-##### Permission
- - `worldedit.fast`
-
-### Rollback
-Perform lookups and execute rollbacks using the edits saved to disk. 
-
-Syntax:
-> `//rb info u:<user> r:<radius> t:<time>` (at least one argument is required)
-
-Example
-> `//rb info r:30 u:Empire92 t:3d5h`
-
-Performing a rollback is done after a lookup using
-> //rb undo`
-
-![](http://i.imgur.com/WAX8XU8.png)
-
-##### Permissions
- - `fawe.rollback`
- - `fawe.rollback.deep`
- - `fawe.rollback.perform`
-
-### Edit cancellation
-Usage: "**//cancel**".  This will cancel your current edit.
-
-##### Permission
- - `fawe.cancel`
-
-### Fix lighting:
-To fix the lighting in an area use "**//fixlighting**".  This is an admin command and bypasses area restrictions.
-
-##### Permission
- - `fawe.fixlighting`
-
-### Region select:
-To select your current WorldEdit region, use "**//wrg**", (if region restrictions are enabled in the config file and the user has the appropriate `fawe.<plugin>` permission).  Selects the region you are standing in if you have build access to the region and your feet are inside the region (ie, not just on top).  Useful if e.g. you want to select the plot you are in.
-
-##### Permission
- - `fawe.worldeditregion`
-
-### Lazy Copy
-Lazily copy an area. It will be copied later when you perform an action with your clipboard such as pasting.
-Usage: `//lazycopy`
-
-##### Permission
- - `worldedit.clipboard.lazycopy`
-
-### Heightmap brush
-`//brush height <radius> [filename.png|#clipboard|null] [rotation] [yscale]`
- - If a file isn't specified, a cone heightmap is used. 
- - The default radius is 5.
- - Put your heightmap files in `FastAsyncWorldEdit/heightmap`. 
- - Accepted formats include `.png`.
-
-##### Permission
-worldedit.brush.height
-
-### Schematic streaming:
-Usage: "**//stream <file>**".  This will bypass area restrictions, clipboard, block logging blockstate/entity limits. Blocks will be placed directly into the world.
-
-##### Permission
- - `fawe.stream`
+# History commands
+#### `//frb <user> <radius> <time>` 
+Perm: `worldedit.history.undo`    
+Desc: Rollback a specific edit
+#### `//frb #import 0 0` 
+Perm: `worldedit.history.import`    
+Desc: Import old history files to the database
+ 
+# Clipboard commands
+#### `//lazycopy` 
+Perm: `worldedit.clipboard.lazycopy`    
+Desc: Use the selected area as your clipboard
+#### `//place` 
+Perm: `worldedit.clipboard.place`    
+Desc: Pastes without tranforming the clipboard
+#### `//download` 
+Perm: `worldedit.clipboard.download`    
+Desc: Downloads your clipboard through the configured web interface
+ 
+# Brushes/Tools
+#### `//brush command <radius> [cmd1;cmd2...]`
+Perm: `worldedit.brush.command
+#### `//brush height [radius=5] [file|#clipboard=null] [rotation=0] [yscale=1.00]`
+Perm: `worldedit.brush.height`    
+Desc: Raise or lower terrain (ommitting an argument will use the default value)
+#### `//brush copy [depth]` 
+Perm: `worldedit.brush.copy`    
+Desc: Recursively explore and copy a clicked object to your clipboard (right click the base of the object)
+#### `//inspect` 
+Perm: `worldedit.tool.inspect`    
+Desc: View past edits at a location
