@@ -1,3 +1,5 @@
+The Anvil API is for modifying unloaded MCA files (`<world>/region`)
+
 Relevant package:
 https://github.com/boy0001/FastAsyncWorldedit/tree/master/core/src/main/java/com/boydti/fawe/jnbt/anvil
 # Using with a FaweQueue
