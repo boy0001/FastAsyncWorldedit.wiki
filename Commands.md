@@ -32,7 +32,7 @@ Desc: Cancel your current edit
 # Region commands
 #### `//fixlighting` 
 Perm: `worldedit.light.fix`    
-Desc: Fix light in a selection
+Desc: Fix light in a selection, or radius 8 chunks if no selection exists
 #### `//removelighting` 
 Perm: `worldedit.light.remove `    
 Desc: Remove light in a selection
