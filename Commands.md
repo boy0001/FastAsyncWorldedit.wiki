@@ -20,8 +20,14 @@ Desc: Toggles WorldEdit undo
 #### `//wea` 
 Perm: `fawe.admin
 Always Bypass Perm: `fawe.bypass
+#### `//wer`
+Perm: `fawe.worldeditregion`
+Desc: Select your current worldedit region
 #### `//fawe [reload|version|threads|debugpaste]`: 
 Perm: `fawe.reload`
+#### `//cancel`
+Perm: `fawe.cancel`
+Desc: Cancel your current edit
 
 # Region commands
 #### `//fixlighting` 
