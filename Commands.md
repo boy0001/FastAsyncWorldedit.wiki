@@ -1,6 +1,7 @@
 # Anvil commands
 These commands operate on entire worlds.
  - The world should not be in use when performing these (unload the world)
+ - It is recommended to run these from console
  
 #### `//countall <world> <blocks>`
 Perm: `worldedit.anvil.countall`    
