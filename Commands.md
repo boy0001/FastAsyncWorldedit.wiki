@@ -73,6 +73,7 @@ Perm: `worldedit.brush.command
 #### `//brush height [radius=5] [file|#clipboard=null] [rotation=0] [yscale=1.00]`
 Perm: `worldedit.brush.height`    
 Desc: Raise or lower terrain (ommitting an argument will use the default value)
+Note: Use a negative yscale to reduce height
 #### `//brush copy [depth]` 
 Perm: `worldedit.brush.copy`    
 Desc: Recursively explore and copy a clicked object to your clipboard (right click the base of the object)
