@@ -76,6 +76,12 @@ Desc: Raise or lower terrain (ommitting an argument will use the default value)
 #### `//brush copy [depth]` 
 Perm: `worldedit.brush.copy`    
 Desc: Recursively explore and copy a clicked object to your clipboard (right click the base of the object)
+#### `//brush blendball` 
+Perm: `worldedit.brush.blendball`    
+Desc: Blend ball brush
+#### `//brush erode` 
+Perm: `worldedit.brush.erode`    
+Desc: Erode brush
 #### `//inspect` 
 Perm: `worldedit.tool.inspect`    
 Desc: View past edits at a location
