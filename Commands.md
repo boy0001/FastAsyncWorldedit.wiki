@@ -50,7 +50,7 @@ Desc: Jumpt to a position
 
 # History commands
 #### `//frb <user> <radius> <time>` 
-Perm: `worldedit.history.undo`    
+Perm: `worldedit.history.rollback`    
 Desc: Rollback a specific edit
 #### `//frb #import 0 0` 
 Perm: `worldedit.history.import`    
@@ -77,12 +77,21 @@ Note: Use a negative yscale to reduce height
 #### `//brush copy [depth]` 
 Perm: `worldedit.brush.copy`    
 Desc: Recursively explore and copy a clicked object to your clipboard (right click the base of the object)
+#### `//brush recursive` 
+Perm: `worldedit.brush.recursive`    
+Desc: Recursively replace blocks
 #### `//brush blendball` 
 Perm: `worldedit.brush.blendball`    
 Desc: Blend ball brush
 #### `//brush erode` 
 Perm: `worldedit.brush.erode`    
 Desc: Erode brush
+#### `//brush line` 
+Perm: `worldedit.brush.line`    
+Desc: Line brush
 #### `//inspect` 
 Perm: `worldedit.tool.inspect`    
 Desc: View past edits at a location
+
+# Masks
+https://github.com/boy0001/FastAsyncWorldedit/wiki/WorldEdit---FAWE-mask-list
