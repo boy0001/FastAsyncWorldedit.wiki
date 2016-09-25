@@ -51,6 +51,7 @@ Explanation: Can negate any mask, this will allow any block not below stone
 #### Expression mask `=[expression]`
 Example: `=abs(z+1)%2-abs(x)%2`    
 Explanation: Restricts to blocks where x and z coords are even numbers.
+Info: http://wiki.sk89q.com/wiki/WorldEdit/Expression_syntax
 
 ## Registering a mask through the API
 ```Java
