@@ -4,6 +4,8 @@ Patterns are used in various commands when changing blocks. e.g. `//set <pattern
 Learn more about the block data format supported by WorldEdit here:
 http://wiki.sk89q.com/wiki/WorldEdit/Block_data_syntax
 
+Note: You can use quotes if you need to nest a pattern.
+
 ## List of Patterns
 #### Simple patterns
 `#clipboard` Use the blocks in your clipboard as the pattern (alias `#copy`)  
