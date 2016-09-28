@@ -71,7 +71,8 @@ Desc: Downloads your clipboard through the configured web interface
  
 # Brushes/Tools
 #### `//brush command <radius> [cmd1;cmd2...]`
-Perm: `worldedit.brush.command
+Perm: `worldedit.brush.command`    
+Desc: Performs multiple WorldEdit commands at the clicked location with a provided selection radius
 #### `//brush height [radius=5] [file|#clipboard=null] [rotation=0] [yscale=1.00]`
 Perm: `worldedit.brush.height`    
 Desc: Raise or lower terrain (ommitting an argument will use the default value)
