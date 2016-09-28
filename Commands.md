@@ -80,7 +80,7 @@ Note: Use a negative yscale to reduce height
 #### `//brush spline <pattern> <radius>`
 Perm `worldedit.brush.spline`    
 Desc: Right click to select some objects, left click to join them together.    
-Note: Insufficient brush radius, or clicking the the wrong spot will result in undesired shapes.    
+Note: Insufficient brush radius, or clicking the the wrong spot will result in undesired shapes. The shapes must be simple lines or loops.        
 Pic1: http://i.imgur.com/CeRYAoV.jpg -> http://i.imgur.com/jtM0jA4.png    
 Pic2: http://i.imgur.com/bUeyc72.png -> http://i.imgur.com/tg6MkcF.png    
 #### `//brush copy [depth]` 
