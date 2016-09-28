@@ -14,8 +14,8 @@ Example: `stone`
 Explanation: Uses stone for the pattern
 
 #### Pattern list `<pattern-1>,<pattern-2>`
-Example: `stone,wood,#clipboard`    
-Example2: `80%stone,20%wood`    
+Example: `stone,wood,bedrock`    
+Example2: `80%stone,10%wood,10%#clipboard`    
 Explanation: Mix several patterns together
 
 #### Relative `#relative:<pattern>`
@@ -24,7 +24,7 @@ Example: `#relative:#clipboard`
 Explanation: The clipboard pattern is offset relative to where you click
 
 #### No axis `#!x:<pattern>`, `#!y:<pattern>`, `#!z:<pattern>`
-Desc: The pattern will not be provided with some coordinate information
+Desc: The pattern will not be provided with some coordinate information    
 Aliases: `#nx`, `#ny`, `#nz`, `#nox`, `#noy`, `#noz`    
 Example: `#!x:#!z:#~:#l3d:<pattern list> 5`    
 Explanation: Will linearly apply the pattern along the y-axis    
