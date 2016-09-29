@@ -18,5 +18,5 @@ Example: `#scale:2.0:2.0:2.0`
 Description: All changes will be scaled up by 2 blocks in each axis
 
 #### Rotate transform `#rotate:<y>:<x>:<z>`
-Example: `#rotate:37.5:0:90:`
-Description: Rotate anything pasted.
+Example: `#rotate:37.5:0:90:`   
+Description: Rotate any changes
