@@ -55,3 +55,8 @@ Also: `#solidspread` and `#surfacespread` will mask to solid/surface respectivel
 #### Masked Pattern `#mask:<mask>:<primary>:<secondary>`
 Example: `#mask:!0:"#spread:5:0:5:#existing":#existing`    
 Explanation: Try spreading, if the block is air, use the existing block (i.e. do nothing).
+
+#### Expression Pattern `=<expression>`
+Example: `=16`    
+Description: Stone, as the combined id is `(id << 4) + data`    
+More: http://wiki.sk89q.com/wiki/WorldEdit/Expression_syntax
