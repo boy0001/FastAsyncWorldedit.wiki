@@ -19,6 +19,8 @@ Desc: Set the brush mask (separate multiple masks by spaces ` ` or colons `:`)
 `#id`: Restrict to initial id    
 `#data`: Restrict to initial data    
 `#iddata`: Restrict to initial id and data    
+`#wall`: Restrict to walls (any block n,e,s,w of air)    
+`#surface`: Restrict to surfaces (any block touching air)    
 #### Block mask `[blocks]`
 Example: `stone,wood`        
 Explanation: Allows any block which is already stone or wood
