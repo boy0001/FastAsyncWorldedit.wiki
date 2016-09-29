@@ -5,7 +5,7 @@ Perm: `worldedit.global-mask`
 Desc: Set the global mask
 #### `//mask [masks...]`
 Perm: `worldedit.brush.options.mask`
-Desc: Set the brush mask (separate multiple masks by spaces)
+Desc: Set the brush mask (separate multiple masks by spaces ` ` or colons `:`)
 
 ## List of masks
 #### Simple masks
