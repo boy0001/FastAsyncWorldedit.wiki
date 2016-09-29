@@ -4,10 +4,10 @@ A transformation can be applied to a brush or globally to modify how changes are
 Related: http://wiki.sk89q.com/wiki/WorldEdit/Region_operations#Deforming_regions
 
 #### `//gtransform [transforms...]`
-Perm: `worldedit.global-transform`
+Perm: `worldedit.global-transform`    
 Desc: Set the global mask
 #### `//transform [transform...]`
-Perm: `worldedit.brush.options.transform`
+Perm: `worldedit.brush.options.transform`    
 Desc: Set the brush mask (separate multiple masks by spaces ` ` or colons `:`)
 
 #### Pattern transform `#pattern:<pattern>`
