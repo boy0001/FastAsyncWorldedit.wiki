@@ -111,3 +111,8 @@ https://github.com/boy0001/FastAsyncWorldedit/wiki/WorldEdit---FAWE-mask-list
 Patterns are used with brushes and other commands:
  - FAWE adds a lot of pattern functionality
 https://github.com/boy0001/FastAsyncWorldedit/wiki/WorldEdit-and-FAWE-patterns
+
+# Transforms
+Transforms are used with brushes and other commands:
+ - FAWE adds the transform command
+https://github.com/boy0001/FastAsyncWorldedit/wiki/Transforms
