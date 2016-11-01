@@ -23,5 +23,5 @@ URL url = new URL(base, "uploads/" + uuid + ".schematic");
 ReadableByteChannel rbc = Channels.newChannel(url.openStream());
 InputStream in = Channels.newInputStream(rbc);
 // Load and paste the stream (assuming it's a schematic format) etc.
-EditSession editSession = ClipboardFormat.SCHEMATIC.load(file).paste(world, position, allowUndo, !noAir, (Transform) null);
+EditSession editSession = ClipboardFormat.SCHEMATIC.load(in).paste(world, position, allowUndo, !noAir, (Transform) null);
 ```
