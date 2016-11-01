@@ -44,7 +44,7 @@ new TaskBuilder()
         return null;
     }
 })
-.execute();
+.build();
 ```
 ### Task meta
 The TaskBuilder extends Metadatable, so you can use it to store temporary data:
