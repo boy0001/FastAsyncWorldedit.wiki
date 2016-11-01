@@ -14,6 +14,12 @@ Desc: Replace all blocks in a world
 #### `//replaceAllPattern <world> [from-blocks] <to-pattern>` 
 Perm: `worldedit.anvil.replaceall`    
 Desc: Replace All blocks in a world that match `[from]` with a specified pattern
+#### (PlotSquared) `/plot trimchunks <world> <trim-unowned>`
+Perm: Console     
+Desc: It will output a duplicate world with all the trimmed chunks removed     
+Example: /plot trimchunks plotworld true     
+Note: You need spare disk space to use this    
+
 
 # General commands
 #### `//fast` 
