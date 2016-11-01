@@ -13,7 +13,8 @@ TaskManager.IMP.async(new Runnable() {
 With the FAWE TaskManager to you can switch to the main thread (from an async one) and run a task.
 
 ``` Java
-// E.g. Get a player's inventory but you are currently on an async thread, and the method isn't safe to use.
+// Get a player's inventory from an async thread
+// E.g. if the method isn't safe to use async
 PlayerInventory inventory = TaskManager.IMP.sync(new RunnableVal<PlayerInventory>() {
     @Override
     public void run(PlayerInventory value) {
