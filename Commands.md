@@ -1,4 +1,5 @@
-These are just the commands FAWE adds (or improves functionality of)
+These are just the commands FAWE adds (or improves functionality of). For the commands already in WorldEdit, see here:
+ - http://wiki.sk89q.com/wiki/WorldEdit/Reference
 
 # Anvil commands
 These commands operate on entire worlds.
