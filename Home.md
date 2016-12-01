@@ -3,8 +3,6 @@
  - [**`> Installation guide <`**](https://github.com/boy0001/FastAsyncWorldedit/releases)
  - [**`> Chat with us on #IntellectualCrafters <`**](http://webchat.esper.net/?nick=&channels=IntellectualCrafters&fg_color=000&fg_sec_color=000&bg_color=FFF)
  - [**`> Find the source on GitHub <`**](https://github.com/boy0001/FastAsyncWorldedit)
- -  `Development builds of this project can be acquired at the provided continuous integration server. 
-These builds have not been approved by the BukkitDev staff. Use them at your own risk. `
  - [**`> Get the latest build from Jenkins <`**](http://ci.athion.net/job/FastAsyncWorldEdit/)
 
 ## Overview:
