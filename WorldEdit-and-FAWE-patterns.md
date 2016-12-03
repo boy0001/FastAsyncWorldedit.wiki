@@ -20,6 +20,10 @@ Example: `stone,wood,bedrock`
 Example2: `80%stone,10%wood,10%#clipboard`    
 Explanation: Mix several patterns together
 
+#### Id/Data `#id:<pattern>` and `#data:<pattern>`
+Example: `//replace 53 #id:57`    
+Explanation: Replace all wooden stairs with cobble and not modifying block data
+
 #### Relative `#relative:<pattern>`
 Aliases: `#~`, `#r`, `#rel`    
 Example: `#relative:#clipboard`    
