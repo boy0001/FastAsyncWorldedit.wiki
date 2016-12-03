@@ -1,6 +1,6 @@
 # Masks
 A mask is a restriction on an edit e.g. only replace blocks below stone. Global masks apply to all edits, brush masks apply to just the current brush.
-#### `//gmask [mask]`
+#### `//gmask [masks...]`    
 Perm: `worldedit.global-mask`
 Desc: Set the global mask
 #### `//mask [masks...]`
