@@ -75,6 +75,11 @@ Desc: Pastes without tranforming the clipboard
 #### `//download` 
 Perm: `worldedit.clipboard.download`    
 Desc: Downloads your clipboard through the configured web interface
+
+# Selection commands
+#### `//sel fuzzy[:<mask]`    
+Desc: Left click to select all connected blocks, right click to add all connected blocks to the existing selection. To select an air cavity, use `//pos1`. Selections are limited to 2048x256x2048 and 16777216 blocks.    
+Usage: `//sel fuzzy`    
  
 # Brushes/Tools
 #### `//brush command <radius> [cmd1;cmd2...]`
