@@ -60,7 +60,8 @@ Desc: Jumpt to a position
 # History commands
 #### `//frb <user> <radius> <time>` 
 Perm: `worldedit.history.rollback`    
-Desc: Rollback a specific edit
+Desc: Rollback a specific edit. The time uses `s`, `m`, `h`, `d`, `y`.    
+Usage: `//frb Empire92 5s`    
 #### `//frb #import 0 0` 
 Perm: `worldedit.history.import`    
 Desc: Import old history files to the database
