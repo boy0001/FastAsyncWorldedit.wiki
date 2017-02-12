@@ -20,7 +20,7 @@ for (Vector pt : new FastIterator(region, editSession)) {
 The following classes will perform chunk preloading:
  - FastIterator
  - Fast2DIterator
- - ChunkIterator
+ - FastChunkIterator
  - BreadFirstSearch
  - RegionVisitor
 
