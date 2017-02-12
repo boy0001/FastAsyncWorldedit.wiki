@@ -21,5 +21,6 @@ TaskManager.IMP.async(new Runnable() {
 Source: https://github.com/boy0001/FastAsyncWorldedit/tree/master/bukkit0/src/main/java/com/boydti/fawe/bukkit/wrapper
 
 ### Notes on async performance
-Some methods will perform slower when used async, see here for a solution:
+https://github.com/boy0001/FastAsyncWorldedit/wiki/Notes-on-async-performance
+And:
 https://github.com/boy0001/FastAsyncWorldedit/wiki/Fawe-TaskManager#sync-task
