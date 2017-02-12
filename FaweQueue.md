@@ -1,6 +1,5 @@
 ### Disclaimer
-If you are just looking to make simple block changes to the world, you should use the [EditSession](https://github.com/boy0001/FastAsyncWorldedit/wiki/WorldEdit-EditSession), or [AsyncWorld](https://github.com/boy0001/FastAsyncWorldedit/wiki/AsyncWorld) instead.
-
+The FaweQueue is the most basic class for modifying the world, and can be fast if used properly. I recommend using Operations/[EditSession](https://github.com/boy0001/FastAsyncWorldedit/wiki/WorldEdit-EditSession) instead since they simplify a lot of abstract tasks and will usually offer better performance than a naive approach with the FaweQueue. There's also the [AsyncWorld](https://github.com/boy0001/FastAsyncWorldedit/wiki/AsyncWorld) if you are more comfortable with the Bukkit API.
 
 ### The FaweQueue
 The FaweQueue is a basic queue for modifying the world from async threads
