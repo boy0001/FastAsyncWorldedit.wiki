@@ -35,6 +35,15 @@ editSession.setBlock(new Vector(x, y, z), new BaseBlock(id, data));
 editSession.flushQueue();
 ```
 
+Here's a FAWE example:
+```Java
+EditSessionBuilder editSessionBuilder = new EditSessionBuilder("world");
+editSessionBuilder.fastmode(true);
+EditSession editSession = editSessionBuilder.build();
+editSession.setBlock(0, 0, 0, new BaseBlock(BlockID.STONE));
+editSession.flushQueue();
+```
+
 ### Undoing an EditSession
 Where `editSession` is what you are undoing.
 ```Java
