@@ -5,6 +5,7 @@ The FaweQueue is the most basic class for modifying the world, and can be fast i
 The FaweQueue is a basic queue for modifying the world from async threads
  - Use it to modify whole chunks or individual blocks efficiently
  - See EditSession or AsyncWorld which will be easier to use but slower
+ - If you need more control, the queue can usually be casted to NMSMappedFaweQueue.
 
 ```Java
 // Auto queuing will mean blocks start to place before it is flushed
