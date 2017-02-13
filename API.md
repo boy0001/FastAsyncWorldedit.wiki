@@ -38,6 +38,7 @@ $ gradlew build
  - [Schematic pasting](https://github.com/boy0001/FastAsyncWorldedit/wiki/Pasting-a-schematic)
  - [NBT stream API](https://github.com/boy0001/FastAsyncWorldedit/wiki/NBT-stream-API)
  - [Custom clipboards](https://github.com/boy0001/FastAsyncWorldedit/wiki/Clipboard-API)
+ - [Recovering corrupt NBT](https://github.com/boy0001/FastAsyncWorldedit/wiki/Recovering-corrupt-NBT-files-(MCA-Schematic-etc.))
 
 ### NMS abstraction
  - [Light API](https://github.com/boy0001/FastAsyncWorldedit/wiki/Light-API)
