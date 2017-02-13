@@ -1,4 +1,4 @@
-Note: Please contact me (ticket, IRC etc.) if you need help recovering files.
+#### Note: Please contact me (ticket, IRC etc.) if you need help recovering files.
 
 If a file in NBT format is partially corrupt, some data can often be recovered. So long as the compression header is intact (if it's a compressed file) and a tag's name is still intact. For GZIP, the compression trailer does not need to be present. 
 
