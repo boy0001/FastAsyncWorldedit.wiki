@@ -12,7 +12,7 @@ editSession.getQueue().setProgressTracker(new RunnableVal2<ProgressType, Integer
             case QUEUE:
                 // <amount> chunks are in the queue
             case DISPATCH:
-                // <amount> chunks have been dispatched total
+                // <amount> chunks left in the queue
             case DONE:
                 // The queue is empty (finishing up)
         }
