@@ -1,6 +1,7 @@
 With FAWE installed, you can register a new ClipboardFormat through the API
 ```Java
-ClipboardFormat.addFormat(new AbstractClipboardFormat("CUSTOM", "custom") { // name of format, aliases...
+ // (name of format, aliases...)
+ClipboardFormat.addFormat(new AbstractClipboardFormat("CUSTOM", "custom") {
     @Override
     public ClipboardReader getReader(InputStream inputStream) throws IOException {
         return new yourCustomClipboardReader();
