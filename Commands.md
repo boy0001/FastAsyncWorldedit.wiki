@@ -83,37 +83,8 @@ Desc: Left click to select all connected blocks, right click to add all connecte
 Usage: `//sel fuzzy`    
  
 # Brushes/Tools
-#### `//brush command <radius> [cmd1;cmd2...]`
-Perm: `worldedit.brush.command`    
-Desc: Performs multiple WorldEdit commands at the clicked location with a provided selection radius
-#### `//brush height [radius=5] [file|#clipboard=null] [rotation=0] [yscale=1.00]`
-Perm: `worldedit.brush.height`    
-Desc: Raise or lower terrain (ommitting an argument will use the default value)
-Note: Use a negative yscale to reduce height
-#### `//brush spline <pattern> <radius>`
-Perm `worldedit.brush.spline`    
-Desc: Right click to select some objects, left click to join them together.    
-Note: Insufficient brush radius, or clicking the the wrong spot will result in undesired shapes. The shapes must be simple lines or loops.        
-Pic1: http://i.imgur.com/CeRYAoV.jpg -> http://i.imgur.com/jtM0jA4.png    
-Pic2: http://i.imgur.com/bUeyc72.png -> http://i.imgur.com/tg6MkcF.png    
-#### `//brush copy [depth]` 
-Perm: `worldedit.brush.copy`    
-Desc: Recursively explore and copy a clicked object to your clipboard (right click the base of the object)
-#### `//brush recursive` 
-Perm: `worldedit.brush.recursive`    
-Desc: Recursively replace blocks
-#### `//brush blendball` 
-Perm: `worldedit.brush.blendball`    
-Desc: Blend ball brush
-#### `//brush erode` 
-Perm: `worldedit.brush.erode`    
-Desc: Erode brush
-#### `//brush line` 
-Perm: `worldedit.brush.line`    
-Desc: Line brush
-#### `//inspect` 
-Perm: `worldedit.tool.inspect`    
-Desc: View past edits at a location
+FAWE adds a lot of brushes and changes the mechanics of them:
+ - https://github.com/boy0001/FastAsyncWorldedit/wiki/Brushes
 
 # Masks
 Masks are used for brushes and other commands:
