@@ -30,6 +30,10 @@ Aliases: `#~`, `#r`, `#rel`
 Example: `#relative:#clipboard`    
 Explanation: The clipboard pattern is offset relative to where you click
 
+#### Biome `#biome:<biome name or id>`    
+Example: `#biome:jungle`       
+Explanation: Used to set a biome   
+
 #### No axis `#!x:<pattern>`, `#!y:<pattern>`, `#!z:<pattern>`
 Desc: The pattern will not be provided with some coordinate information    
 Aliases: `#nx`, `#ny`, `#nz`, `#nox`, `#noy`, `#noz`    
