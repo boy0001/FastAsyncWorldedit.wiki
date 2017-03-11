@@ -1,6 +1,7 @@
 FAWE changes a lot of how brushes are handled in WorldEdit. 
 ### Equipping a brush:
-`/br <brush>`    
+Bind to both:
+`/br <brush>`        
 Equip it to right click:
 `/br primary <brush>`    
 Equip in to left click:
@@ -58,7 +59,7 @@ Note: Decrease brush radius, and enabled visualization to assist with placement 
 #### `//brush recursive <pattern> [radius=5]`      
 Perm: `worldedit.brush.recursive`    
 Desc: Set all connected blocks    
-Flags: -d will apply in depth first order
+Flags: -d will apply in depth first order    
 Note: Set a mask to change behavior
 #### `//brush line <pattern> [radius=0]`      
 Perm: `worldedit.brush.line`    
@@ -80,10 +81,10 @@ Desc: Creates uneven lines separating terrain into multiple pieces
 #### `//brush color <pattern> [radius=5] [file|#clipboard|imgur=null] [rotation=360] [yscale=1.0]`      
 Perm: `worldedit.brush.stencil`    
 Desc: Use a height map to paint any surface    
-Flags: -w: Only applies at max saturation, -r: Applies random rotation
+Flags: -w: Only applies at max saturation, -r: Applies random rotation    
 #### `//brush height [radius=5] [file|#clipboard|imgur=null] [rotation=0] [yscale=1.00]`      
 Perm: `worldedit.brush.height`    
-Desc: Raise or lower terrain (ommitting an argument will use the default value)
+Desc: Raise or lower terrain (ommitting an argument will use the default value)    
 Note: Use a negative yscale to reduce height    
 Flags: -r: Enables random rotation
 #### `//brush flat [radius=5] [file|#clipboard|imgur=null] [rotation=0] [yscale=1.00]`      
@@ -94,7 +95,7 @@ Note: Use `/br cliff` For sharper default heightmap
 #### `//brush scatter <patter> [radius=5] [points=5] [distance=1]`      
 Perm: `worldedit.brush.scatter`    
 Desc: Set a number of blocks randomly on a surface each a certain distance apart    
-Flags: -o To overlay the pattern
+Flags: -o To overlay the pattern    
 Example 1: `/br scatter #fullcopy 30 5 -o` - Places your clipboard (e.g. tree) randomly on the surface    
 #### `//brush splatter <pattern> [radius=5] [seeds=1] [recursion=5] [solid=true]`      
 Perm: `worldedit.brush.splatter`    
