@@ -37,15 +37,21 @@ $ gradlew build
 ### NBT and Formats
  - [Schematic pasting](https://github.com/boy0001/FastAsyncWorldedit/wiki/Pasting-a-schematic)
  - [NBT stream API](https://github.com/boy0001/FastAsyncWorldedit/wiki/NBT-stream-API)
- - [Custom clipboards](https://github.com/boy0001/FastAsyncWorldedit/wiki/Clipboard-API)
+ - [Custom clipboard formats](https://github.com/boy0001/FastAsyncWorldedit/wiki/Clipboard-API)
  - [Recovering corrupt NBT](https://github.com/boy0001/FastAsyncWorldedit/wiki/Recovering-corrupt-NBT-files-(MCA-Schematic-etc.))
 
 ### NMS abstraction
  - [Light API](https://github.com/boy0001/FastAsyncWorldedit/wiki/Light-API)
- - [NMSMappedFaweQueue](https://github.com/boy0001/FastAsyncWorldedit/wiki/FaweQueue#nms-methods)
+ - [NMSMappedFaweQueue](https://github.com/boy0001/FastAsyncWorldedit/wiki/FaweQueue#nms-methods)    
+ - [Packet Sending](https://github.com/boy0001/FastAsyncWorldedit/wiki/Packet-sending)
 
 ### Web
  - [Web API](https://github.com/boy0001/FastAsyncWorldedit/wiki/Web-API)
+
+### Extending features
+ - [Adding Custom Masks](https://github.com/boy0001/FastAsyncWorldedit/wiki/Registering-Custom-Masks)
+ - [Adding Custom Brushes](https://github.com/boy0001/FastAsyncWorldedit/wiki/Registering-custom-brushes-or-commands)
+
 
 ## FaweAPI class:
 https://github.com/boy0001/FastAsyncWorldedit/blob/master/core/src/main/java/com/boydti/fawe/FaweAPI.java
