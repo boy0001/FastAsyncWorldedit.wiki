@@ -21,3 +21,4 @@ For normal WorldEdit perms: http://wiki.sk89q.com/wiki/WorldEdit/Permissions
  - `fawe.towny`
  - `fawe.towny.*`
  - `fawe.worldguard`
+ - `fawe.worldguard.member`
