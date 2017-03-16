@@ -36,7 +36,7 @@ editSession.flushQueue();
 Here's a FAWE example:
 ```Java
 EditSession editSession = new EditSessionBuilder(world).fastmode(true).build();
-editSession.setBlock(0, 0, 0, new BaseBlock(BlockID.STONE));
+editSession.setBlock(new Vector(x, y, z), new BaseBlock(id, data));
 editSession.flushQueue();
 ```
 
