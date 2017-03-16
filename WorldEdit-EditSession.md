@@ -5,7 +5,7 @@ Example:
 ```Java
 EditSession editSession = new EditSessionBuilder(world)
 .fastmode(true)
-.build;
+.build();
 ```
 Unset values will revert to their default:
  - player: The player doing the edit (defaults to to null)
