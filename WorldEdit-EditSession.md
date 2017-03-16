@@ -3,9 +3,7 @@ The EditSession is used by WorldEdit to make and record changes to the World. Th
 
 Example:
 ```Java
-EditSession editSession = new EditSessionBuilder(world)
-.fastmode(true)
-.build();
+EditSession editSession = new EditSessionBuilder(world).fastmode(true).build();
 ```
 Unset values will revert to their default:
  - player: The player doing the edit (defaults to to null)
@@ -37,9 +35,7 @@ editSession.flushQueue();
 
 Here's a FAWE example:
 ```Java
-EditSessionBuilder editSessionBuilder = new EditSessionBuilder("world");
-editSessionBuilder.fastmode(true);
-EditSession editSession = editSessionBuilder.build();
+EditSession editSession = new EditSessionBuilder(world).fastmode(true).build();
 editSession.setBlock(0, 0, 0, new BaseBlock(BlockID.STONE));
 editSession.flushQueue();
 ```
