@@ -10,7 +10,6 @@ Note: You can use quotes if you need to nest a pattern.
 #### Simple patterns
 `#clipboard` Use the blocks in your clipboard as the pattern (alias `#copy`)  
 `#existing` Use the block that is already there (alias `#*`)    
-`#fullcopy` All blocks are replaced by the full clipboard (e.g. replace all wool with a tree you copied)    
 
 #### Block pattern `<block>`
 Example: `stone`        
@@ -20,6 +19,16 @@ Explanation: Uses stone for the pattern
 Example: `stone,wood,bedrock`    
 Example2: `80%stone,10%wood,10%#clipboard`    
 Explanation: Mix several patterns together
+
+#### Biomes `#biome:<biome`    
+Example: `#biome:forest`    
+Explanation places the forest biome at the position
+
+#### Full copy `#fullcopy[:<folder|file|url>[:<rotate=true|false>]]`    
+Example `#fullcopy`    
+Explanation: Places your full clipboard at each block
+Example `#fullcopy:trees/spruce:true`    
+Explanation: Places a random rotated schematic from `trees/spruce` at each block.
 
 #### Id/Data `#id:<pattern>` and `#data:<pattern>`
 Example: `//replace 53 #id:57`    
