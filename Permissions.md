@@ -22,3 +22,7 @@ For normal WorldEdit perms: http://wiki.sk89q.com/wiki/WorldEdit/Permissions
  - `fawe.towny.*`
  - `fawe.worldguard`
  - `fawe.worldguard.member`
+
+### Extended WorldEdit permissions:
+ - `worldedit.schematic.load.other` (allow loading of schematics in the main schematics folder via ../ when per-player-schematics are enabled)
+ - `worldedit.schematic.save.other` (allow asving of schematics in the main schematics folder via ../ when per-player-schematics are enabled)
