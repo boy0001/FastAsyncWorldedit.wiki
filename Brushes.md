@@ -8,12 +8,12 @@ Equip in to left click:
 `/br secondary <brush>`    
 
 ### Changing brush settings
- - [`/mat <pattern>`](https://github.com/boy0001/FastAsyncWorldedit/wiki/WorldEdit-and-FAWE-patterns)      
- - [`/mask <mask>`](https://github.com/boy0001/FastAsyncWorldedit/wiki/WorldEdit---FAWE-mask-list)    
- - [`/smask <mask>`](https://github.com/boy0001/FastAsyncWorldedit/wiki/WorldEdit---FAWE-mask-list)      
- - [`/transform <transform>`](https://github.com/boy0001/FastAsyncWorldedit/wiki/Transforms)   
- - `/range <range>`   
- - `/size <size>`     
+ - [`/mat <pattern>`](https://github.com/boy0001/FastAsyncWorldedit/wiki/WorldEdit-and-FAWE-patterns) - Patterns decide what is placed      
+ - [`/mask <mask>`](https://github.com/boy0001/FastAsyncWorldedit/wiki/WorldEdit---FAWE-mask-list) - A destination mask decides if a block should be changed    
+ - [`/smask <mask>`](https://github.com/boy0001/FastAsyncWorldedit/wiki/WorldEdit---FAWE-mask-list) - A source mask changes if a block can be placed      
+ - [`/transform <transform>`](https://github.com/boy0001/FastAsyncWorldedit/wiki/Transforms) - A transform changes where the blocks are placed   
+ - `/range <range>` - The distance you can use the brush at   
+ - `/size <size>` - The size of the brush (e.g. radius 10 sphere)     
  - `/none` - Unbind tool    
 Use the `-h` flag to change the settings for your offhand brush. 
 
