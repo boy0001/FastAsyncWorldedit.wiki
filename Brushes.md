@@ -8,10 +8,10 @@ Equip in to left click:
 `/br secondary <brush>`    
 
 ### Changing brush settings
- - `/mat <material>`      
- - `/mask <mask>`      
- - `/smask <mask>`      
- - `/transform <transform>`   
+ - [`/mat <pattern>`](https://github.com/boy0001/FastAsyncWorldedit/wiki/WorldEdit-and-FAWE-patterns)      
+ - [`/mask <mask>`](https://github.com/boy0001/FastAsyncWorldedit/wiki/WorldEdit---FAWE-mask-list)    
+ - [`/smask <mask>`](https://github.com/boy0001/FastAsyncWorldedit/wiki/WorldEdit---FAWE-mask-list)      
+ - [`/transform <transform>`](https://github.com/boy0001/FastAsyncWorldedit/wiki/Transforms)   
  - `/range <range>`   
  - `/size <size>`     
  - `/none` - Unbind tool    
@@ -71,6 +71,9 @@ Desc: Click to select some objects,click the same block twice to connect the obj
 Note: Insufficient brush radius, or clicking the the wrong spot will result in undesired shapes. The shapes must be simple lines or loops.        
 Pic1: http://i.imgur.com/CeRYAoV.jpg -> http://i.imgur.com/jtM0jA4.png    
 Pic2: http://i.imgur.com/bUeyc72.png -> http://i.imgur.com/tg6MkcF.png    
+#### `//brush surfacespline <pattern> [size=0] [tension=0] [bias=0] [continuity=0] [quality=10]`      
+Perm `worldedit.brush.surfacespline`    
+Desc: Creat a spline on the surface    
 #### `//brush sphere <pattern> [radius=5]`      
 Perm: `worldedit.brush.sphere`    
 Desc: Creates a sphere     
@@ -143,6 +146,12 @@ Flags:
 #### `//brush extinguish [radius=5]`      
 Perm: `worldedit.brush.ex`    
 Desc: Extinguish fires    
+#### `//br apply <cuboid|sphere|cyl> <size> <forest|item|set> <value>`
+Desc: Apply a function on click
+Perm: `worldedit.brush.apply`     
+#### `//br paint<cuboid|sphere|cyl> <size> <density> <forest|item|set> <value>`
+Desc: Apply a function with a given density on click
+Perm: `worldedit.brush.paint`     
 #### `//brush clipboard`      
 Perm: `worldedit.brushclipboard.`    
 Desc: Deprecated    
