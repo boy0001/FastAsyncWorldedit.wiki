@@ -10,6 +10,9 @@ Desc: Set the global mask
 Perm: `worldedit.brush.options.transform`    
 Desc: Set the brush mask (separate multiple masks by spaces ` ` or colons `:`)
 
+#### Offset transform `#offset:<dx>:<dy>:<dz>`
+Desc: Offsets block placement    
+
 #### Pattern transform `#pattern:<pattern>`
 Desc: Any blocks changed will use the pattern instead
 
