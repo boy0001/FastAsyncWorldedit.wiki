@@ -94,8 +94,18 @@ Flags: -r: Enables random rotation
 Perm: `worldedit.brush.height`       
 Desc: Flattens terrain according to a heightmap    
 Flags: -r: Enables random rotation for the heightmap    
-Note: Use `/br cliff` For sharper default heightmap    
-#### `//brush scatter <patter> [radius=5] [points=5] [distance=1]`      
+Note: Use `/br cliff` For sharper default heightmap 
+#### `//brush layer <radius> <pattern1> <patern2> <pattern3>...`      
+Perm: `worldedit.brush.layer`    
+Desc: Replaces terrain with a layer.    
+Flags: -r To randomly rotate schematics    
+Example: `/br pschem "grass \0:0" tree.schematic ` - Places a tree randomly on flat grass   
+#### `//brush populateschematic <mask> <schematic file|folder|url> [radius=30] [density=50]`      
+Perm: `worldedit.brush.populateschematic`    
+Desc: Place a schematic randomly on a surface.    
+Flags: -r To randomly rotate schematics    
+Example: `/br pschem "grass \0:0" tree.schematic ` - Places a tree randomly on flat grass    
+#### `//brush scatter <pattern> [radius=5] [points=5] [distance=1]`      
 Perm: `worldedit.brush.scatter`    
 Desc: Set a number of blocks randomly on a surface each a certain distance apart    
 Flags: -o To overlay the pattern    
