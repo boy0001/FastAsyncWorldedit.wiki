@@ -20,8 +20,16 @@ Perm: Console
 Desc: It will output a duplicate world with all the trimmed chunks removed     
 Example: /plot trimchunks plotworld true     
 Note: You need spare disk space to use this    
-
-
+#### (PlotSquared) `/plot replaceall <from-blocks> <to-blocks>`
+Perm: `plots.replaceall`      
+Desc: Replace all blocks in the plot world 
+Note: Requires `enabled-components.worlds` in the PlotSquared `settings.yml`     
+#### (PlotSquared) `/plot createfromimage <url>`
+Perm: `plots.createfromimage`      
+Desc: Starts world creation from a heightmap image.
+Example: `/2 cfi  <setbiome|setoverlay|setmain|setfloor|setcolumn|addcaves|addore[s]|addschems|done|cancel>`     
+Example: https://www.youtube.com/watch?v=cJZk1GTig7A          
+Note: Requires `enabled-components.worlds` in the PlotSquared `settings.yml`     
 # General commands
 #### `//fast` 
 Perm: `worldedit.fast`    
