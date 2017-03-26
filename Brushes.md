@@ -98,8 +98,7 @@ Note: Use `/br cliff` For sharper default heightmap
 #### `//brush layer <radius> <pattern1> <patern2> <pattern3>...`      
 Perm: `worldedit.brush.layer`    
 Desc: Replaces terrain with a layer.    
-Flags: -r To randomly rotate schematics    
-Example: `/br pschem "grass \0:0" tree.schematic ` - Places a tree randomly on flat grass   
+Example: `/br layer 5 95:1 95:2 35:15` - Places several layers on a surface        
 #### `//brush populateschematic <mask> <schematic file|folder|url> [radius=30] [density=50]`      
 Perm: `worldedit.brush.populateschematic`    
 Desc: Place a schematic randomly on a surface.    
