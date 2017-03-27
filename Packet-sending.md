@@ -1,4 +1,4 @@
-FAWE can send block changes either by refreshing the chunk, or sending individual block changes. Brush visualization is an example of the later, in which block changes are sent to only one player (Note: Blocks don't have to be changed on the server).
+FAWE can send block changes either by refreshing the chunk, or sending individual block changes. Brush visualization is an example of the latter, in which block changes are sent to only one player (Note: Blocks don't have to be changed on the server).
 
 There's the VisualExtent which is optimized to only send 1 block (glass), and reset the changes after.
 ```Java
