@@ -98,6 +98,7 @@ Snow Pic: https://i.imgur.com/Hrzn0I4.png
 Perm: `worldedit.brush.height`       
 Desc: Flattens terrain according to a heightmap    
 Flags: -r: Enables random rotation for the heightmap    
+       -l Will use block data as layers (e.g. snow)
 Note: Use `/br cliff` For sharper default heightmap     
 #### `//brush layer <radius> <pattern1> <patern2> <pattern3>...`      
 Perm: `worldedit.brush.layer`    
