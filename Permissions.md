@@ -1,4 +1,5 @@
-For normal WorldEdit perms: http://wiki.sk89q.com/wiki/WorldEdit/Permissions
+### For normal WorldEdit perms: http://wiki.sk89q.com/wiki/WorldEdit/Permissions
+### For command related permissions: https://github.com/boy0001/FastAsyncWorldedit/wiki/Commands
 # Permissions:
 ### Admin permissions:
  - `fawe.admin` (allow bypassing through `/wea` command)
