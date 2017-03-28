@@ -1,32 +1,13 @@
 # `FastAsyncWorldEdit`
- 
- - [**`> Installation guide <`**](https://github.com/boy0001/FastAsyncWorldedit/releases)
- - [**`> Chat with us on #IntellectualCrafters <`**](http://webchat.esper.net/?nick=&channels=IntellectualCrafters&fg_color=000&fg_sec_color=000&bg_color=FFF)
- - [**`> Find the source on GitHub <`**](https://github.com/boy0001/FastAsyncWorldedit)
- - [**`> Get the latest build from Jenkins <`**](http://ci.athion.net/job/FastAsyncWorldEdit/)
-
-## Overview:
 > FAWE is an addon for WorldEdit that drastically improves its performance and adds a lot of new functionality by replacing most of the core classes.   
 
-## Features:
- - Incredibly fast, lag free and uses minimal memory
- - Support for protection plugins (see below)
- - Advanced per player limits and inventory settings
- - All commands and messages are [`translatable`](https://gist.github.com/boy0001/1b9aaa07b6e546721faa7307d4dd846b)
- - No setup web integration: [`http://empcraft.com/fawe`](http://empcraft.com/fawe)
- - Adds commands to [`change blocks in entire worlds`](https://github.com/boy0001/FastAsyncWorldedit/wiki/Commands#anvil-commands)
- - Fast built in [`logging and rollback`](https://github.com/boy0001/FastAsyncWorldedit/wiki/Commands#history-commands) (see below)
- - Instant copying of arbitrary size: `//lazycopy`
- - Adds a lot of powerful new [`brushes and tools`](https://github.com/boy0001/FastAsyncWorldedit/wiki/Commands#brushestools)
- - Adds a lot more [`mask`](https://github.com/boy0001/FastAsyncWorldedit/wiki/WorldEdit---FAWE-mask-list) functionality
- - Adds a lot more [`pattern`](https://github.com/boy0001/FastAsyncWorldedit/wiki/WorldEdit-and-FAWE-patterns) functionality
- - Adds edit [`transforms`](https://github.com/boy0001/FastAsyncWorldedit/wiki/Transforms)
- - Supports new file formats (Structure block, PNG, BD)
- - Adds commands for fixing or changing [`lighting`](https://github.com/boy0001/FastAsyncWorldedit/wiki/Commands#region-commands)
- - Allows WorldEdit to be used from console: `//jumpto world,0,0,0`
- - Fixes bugs in WorldEdit such as block rotation, pasting entities, etc.
- - Can load corrupt schematic files
- - Unlimited undo/redo with history/clipboard on disk
+### - [**`> Installation <`**](https://github.com/boy0001/FastAsyncWorldedit/releases)
+### - **`> Chat `**[`IRC`](http://webchat.esper.net/?nick=&channels=IntellectualCrafters&fg_color=000&fg_sec_color=000&bg_color=FFF)`|`[`Discord`](https://discord.gg/JktPC)`|`[`Gitter`](https://gitter.im/PlotSquared/Lobby?utm_source=share-link&utm_medium=link&utm_campaign=share-link)**` <`**
+### - [**`> Source <`**](https://github.com/boy0001/FastAsyncWorldedit)
+### - [**`> Builds <`**](http://ci.athion.net/job/FastAsyncWorldEdit/)
+### - [**`> API <`**](https://github.com/boy0001/FastAsyncWorldedit/wiki/API)    
+### - [**`> Commands <`**](https://github.com/boy0001/FastAsyncWorldedit/wiki/Commands)
+### - [**`> Permissions <`**](https://github.com/boy0001/FastAsyncWorldedit/wiki/Permissions)
 
 ## Supported platforms
 > PC: SP/MP, MCPE: MP
@@ -38,9 +19,6 @@
  - Forge
  - Sponge
  - Nukkit
-
-## For developers: [See here](https://github.com/boy0001/FastAsyncWorldedit/wiki/API)
-> Async world manipulation, loading, lighting + examples.
 
 ## Region restrictions:
 > The following plugins are supported:
