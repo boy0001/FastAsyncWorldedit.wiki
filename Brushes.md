@@ -42,10 +42,12 @@ With FAWE you can visualize how the brush will change blocks:
  - 1 = Single point
  - 2 = All block changes are visualized
 
+Pic: https://i.imgur.com/J2g6Qfn.jpg
 ### Brushes
 #### `//brush blendball [radius=5]`      
 Perm: `worldedit.brush.blendball`    
 Desc: Blend terrain    
+Pic: https://i.imgur.com/cNUQUkj.png -> https://i.imgur.com/hFOFsNf.png
 #### `//brush erode [radius=5]`      
 Perm: `worldedit.brush.erode`    
 Desc: Erode terrain     
@@ -81,6 +83,7 @@ Flags: -h: creates a hollow sphere
 #### `//brush shatter <pattern> [radius=10] [count=10]`      
 Perm: `worldedit.brush.shatter`    
 Desc: Creates uneven lines separating terrain into multiple pieces    
+Pic: https://i.imgur.com/rNQvqRL.jpg
 #### `//brush color <pattern> [radius=5] [file|#clipboard|imgur=null] [rotation=360] [yscale=1.0]`      
 Perm: `worldedit.brush.stencil`    
 Desc: Use a height map to paint any surface    
@@ -89,16 +92,18 @@ Flags: -w: Only applies at max saturation, -r: Applies random rotation
 Perm: `worldedit.brush.height`    
 Desc: Raise or lower terrain (ommitting an argument will use the default value)    
 Note: Use a negative yscale to reduce height    
-Flags: -r: Enables random rotation
+Flags: -r: Enables random rotation    
+Snow Pic: https://i.imgur.com/Hrzn0I4.png   
 #### `//brush flat [radius=5] [file|#clipboard|imgur=null] [rotation=0] [yscale=1.00]`      
 Perm: `worldedit.brush.height`       
 Desc: Flattens terrain according to a heightmap    
 Flags: -r: Enables random rotation for the heightmap    
-Note: Use `/br cliff` For sharper default heightmap 
+Note: Use `/br cliff` For sharper default heightmap     
 #### `//brush layer <radius> <pattern1> <patern2> <pattern3>...`      
 Perm: `worldedit.brush.layer`    
 Desc: Replaces terrain with a layer.    
 Example: `/br layer 5 95:1 95:2 35:15` - Places several layers on a surface        
+Pic: https://i.imgur.com/XV0vYoX.png
 #### `//brush populateschematic <mask> <schematic file|folder|url> [radius=30] [density=50]`      
 Perm: `worldedit.brush.populateschematic`    
 Desc: Place a schematic randomly on a surface.    
@@ -113,6 +118,7 @@ Example 1: `/br scatter #fullcopy 30 5 -o` - Places your clipboard (e.g. tree) r
 Perm: `worldedit.brush.splatter`    
 Desc: Sets a bunch of blocks randomly on a surface     
 Example: `/br splatter stone,dirt 30 15`    
+Pic: https://i.imgur.com/hMD29oO.png    
 Note: The seeds define how many splotches there are, recursion defines how large, solid defines whether the pattern is applied per seed, else per block.    
 #### `//brush scmd <scatter-radius> <points> <cmd-radius> <cmd1;cmd2...>`      
 Perm: `worldedit.brush.scattercommand`    
