@@ -3,11 +3,11 @@
 
 ### - [**`> Installation <`**](https://github.com/boy0001/FastAsyncWorldedit/releases)
 ### - **`> Chat `**[`IRC`](http://webchat.esper.net/?nick=&channels=IntellectualCrafters&fg_color=000&fg_sec_color=000&bg_color=FFF)`|`[`Discord`](https://discord.gg/JktPC)`|`[`Gitter`](https://gitter.im/PlotSquared/Lobby?utm_source=share-link&utm_medium=link&utm_campaign=share-link)**` <`**
-### - [**`> Source <`**](https://github.com/boy0001/FastAsyncWorldedit)
+### - [**`> Source`**](https://github.com/boy0001/FastAsyncWorldedit)` | `[**`API <`**](https://github.com/boy0001/FastAsyncWorldedit/wiki/API)
 ### - [**`> Builds <`**](http://ci.athion.net/job/FastAsyncWorldEdit/)
-### - [**`> API <`**](https://github.com/boy0001/FastAsyncWorldedit/wiki/API)    
 ### - [**`> Commands <`**](https://github.com/boy0001/FastAsyncWorldedit/wiki/Commands)
 ### - [**`> Permissions <`**](https://github.com/boy0001/FastAsyncWorldedit/wiki/Permissions)
+### - [**`> Report Issue/Feature <`**](https://github.com/boy0001/FastAsyncWorldedit/issues/new)
 
 ## Supported platforms
 > PC: SP/MP, MCPE: MP
