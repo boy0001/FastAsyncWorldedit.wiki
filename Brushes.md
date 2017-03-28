@@ -92,13 +92,12 @@ Flags: -w: Only applies at max saturation, -r: Applies random rotation
 Perm: `worldedit.brush.height`    
 Desc: Raise or lower terrain (ommitting an argument will use the default value)    
 Note: Use a negative yscale to reduce height    
-Flags: -r: Enables random rotation    
+Flags: `-r`: Enables random rotation `-l`: Use block data as layers (e.g. snow)      
 Snow Pic: https://i.imgur.com/Hrzn0I4.png   
 #### `//brush flat [radius=5] [file|#clipboard|imgur=null] [rotation=0] [yscale=1.00]`      
 Perm: `worldedit.brush.height`       
 Desc: Flattens terrain according to a heightmap    
 Flags: -r: Enables random rotation for the heightmap    
-       -l Will use block data as layers (e.g. snow)
 Note: Use `/br cliff` For sharper default heightmap     
 #### `//brush layer <radius> <pattern1> <patern2> <pattern3>...`      
 Perm: `worldedit.brush.layer`    
