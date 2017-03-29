@@ -36,7 +36,7 @@ Perm: `worldedit.fast`
 Desc: Toggles WorldEdit undo
 #### `//wea` 
 Perm: `fawe.admin
-Always Bypass Perm: `fawe.bypass
+Always Bypass Perm: `fawe.bypass`
 #### `//wer`
 Perm: `fawe.worldeditregion`
 Desc: Select your current worldedit region
