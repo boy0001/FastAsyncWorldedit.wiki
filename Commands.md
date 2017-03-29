@@ -35,7 +35,7 @@ Note: Requires `enabled-components.worlds` in the PlotSquared `settings.yml`
 Perm: `worldedit.fast`    
 Desc: Toggles WorldEdit undo
 #### `//wea` 
-Perm: `fawe.admin
+Perm: `fawe.admin`
 Always Bypass Perm: `fawe.bypass`
 #### `//wer`
 Perm: `fawe.worldeditregion`
