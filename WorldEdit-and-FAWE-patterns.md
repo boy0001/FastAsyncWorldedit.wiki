@@ -20,10 +20,6 @@ Example: `stone,wood,bedrock`
 Example2: `80%stone,10%wood,10%#clipboard`    
 Explanation: Mix several patterns together
 
-#### Biomes `#biome:<biome`    
-Example: `#biome:forest`    
-Explanation places the forest biome at the position
-
 #### Full copy `#fullcopy[:<folder|file|url>[:<rotate=true|false>]]`    
 Example `#fullcopy`    
 Explanation: Places your full clipboard at each block
