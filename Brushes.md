@@ -40,9 +40,10 @@ With FAWE you can visualize how the brush will change blocks:
 `/br vis <0-2>`    
  - 0 = No visualization
  - 1 = Single point
- - 2 = All block changes are visualized
+ - 2 = All block changes are visualized     
 
-Pic: https://i.imgur.com/J2g6Qfn.jpg
+Video: https://www.youtube.com/watch?v=xX-MTSLoNXw    
+Pic: https://i.imgur.com/J2g6Qfn.jpg    
 ### Brushes
 #### `//brush blendball [radius=5]`      
 Perm: `worldedit.brush.blendball`    
@@ -76,6 +77,7 @@ Pic2: http://i.imgur.com/bUeyc72.png -> http://i.imgur.com/tg6MkcF.png
 #### `//brush surfacespline <pattern> [size=0] [tension=0] [bias=0] [continuity=0] [quality=10]`      
 Perm `worldedit.brush.surfacespline`    
 Desc: Creat a spline on the surface    
+Video: https://www.youtube.com/watch?v=zSN-2jJxXlM    
 #### `//brush sphere <pattern> [radius=5]`      
 Perm: `worldedit.brush.sphere`    
 Desc: Creates a sphere     
@@ -133,6 +135,7 @@ Perm: `worldedit.brush.copy`
 Desc: Recursively copies blocks to your clipboard on first click, then pastes      
 Flags: -r: Applies random rotation    
 Note: Works well with the clipboard scroll action    
+Video: https://www.youtube.com/watch?v=RPZIaTbqoZw
 #### `//brush gravity [radius=5]`      
 Perm: `worldedit.brush.gravity`    
 Desc: Makes blocks fall    
