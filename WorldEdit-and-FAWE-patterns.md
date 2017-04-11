@@ -63,8 +63,12 @@ Explanation: Offset the relative clipboard pattern by 5y
 
 #### Spread `#spread:<x>:<y>:<z>:<pattern>`
 Example: `#spread:5:0:5:#existing`    
-Explanation: Horizontally spread existing blocks by 5     
-Also: `#solidspread` and `#surfacespread` will mask to solid/surface respectively
+Explanation: Horizontally spread existing blocks by 5      
+Also: `#solidspread` to mask to solid blocks     
+
+#### Surface Spread `#surfacespread:<distance>:<pattern>`   
+Example: `#surfacespread:5:#existing`    
+Explanation: Spread blocks on the surface by 5 blocks     
 
 #### Masked Pattern `#mask:<mask>:<primary>:<secondary>`
 Example: `#mask:!0:"#spread:5:0:5:#existing":#existing`    
