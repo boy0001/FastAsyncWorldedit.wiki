@@ -1,25 +1,53 @@
-These are just the commands FAWE adds (or improves functionality of). For the commands already in WorldEdit, see here:
- - http://wiki.sk89q.com/wiki/WorldEdit/Reference
+> These are just the commands FAWE adds (or improves functionality of). For the commands already in WorldEdit, see here:
+>  - http://wiki.sk89q.com/wiki/WorldEdit/Reference
 
 # Anvil commands
-These commands operate on entire worlds.
- - The world should not be in use when performing these (unload the world)
- - It is recommended to run these from console
+Anvil commands are used to manipulate entire worlds, or billions of blocks very quickly. It works by directly modifying the world region files.
+
+---
+
+> ### `!! These commands operate on entire worlds !!`
+> - The world should not be in use when performing these (unload the world)
+> - It is recommended to run these from console
+
+---
  
-#### `//countall <world> <blocks>`
+#### `//anvil countall <world> <blocks>`
 Perm: `worldedit.anvil.countall`    
 Desc: Count all the blocks in a world
-#### `//replaceAll <world> [from-blocks] <to-blocks>` 
+#### `//anvil replaceAll <world> [from-blocks] <to-blocks>` 
 Perm: `worldedit.anvil.replaceall`    
 Desc: Replace all blocks in a world
-#### `//replaceAllPattern <world> [from-blocks] <to-pattern>` 
+#### `//anvil replaceAllPattern <world> [from-blocks] <to-pattern>` 
 Perm: `worldedit.anvil.replaceall`    
 Desc: Replace All blocks in a world that match `[from]` with a specified pattern
+#### `//anvil deleteallold <world> <age-ticks> [file-age=60000]`
+Perm: `worldedit.anvil.deleteallold`    
+Desc: Delete all chunks which haven't been occupied for `age-ticks` and have been accessed since `file-age` (ms) after creation     
 #### (PlotSquared) `/plot trimchunks <world> <trim-unowned>`
 Perm: Console     
 Desc: It will output a duplicate world with all the trimmed chunks removed     
 Example: /plot trimchunks plotworld true     
 Note: You need spare disk space to use this    
+
+---
+
+> ### `!! These commands operate within existing worlds !!`
+> - The server will be frozen while they perform
+> - Increase spigot's `timeout-time` if you need to do anything large
+> - These commands can operate at larger scales than normal WorldEdit commands. 
+
+---
+
+#### `//anvil replace [from] <to>`
+Perm: `anvil.replace`    
+Desc: Replace blocks in your selection using Anvil    
+#### `//anvil copy`
+Perm: `anvil.copy`    
+Desc: Copy a region to your anvil clipboard    
+#### `//anvil paste`
+Perm: `anvil.paste`    
+Desc: Paste your anvil clipboard    
 #### (PlotSquared) `/plot replaceall <from-blocks> <to-blocks>`
 Perm: `plots.replaceall`      
 Desc: Replace all blocks in the plot world 
