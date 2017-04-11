@@ -49,6 +49,12 @@ Desc: Import old history files to the database
 #### `//lazycopy` 
 Perm: `worldedit.clipboard.lazycopy`    
 Desc: Use the selected area as your clipboard
+#### `//lazycut` 
+Perm: `worldedit.clipboard.lazycut`    
+Desc: Use the selected area as your clipboard
+#### `//loadall [<format>] <filename|folder|url>` 
+Perm: `worldedit.clipboard.load`    
+Desc: Load multiple clipboards (paste will randomly choose one)    
 #### `//place` 
 Perm: `worldedit.clipboard.place`    
 Desc: Pastes without tranforming the clipboard
