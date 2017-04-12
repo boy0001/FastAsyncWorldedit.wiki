@@ -40,6 +40,9 @@ streamer.addReader("Schematic.Blocks.?", new NBTStreamer.NBTStreamReader<Integer
 
 // Now that we have the readers we want, we can read through the file
 streamer.readFully();
+// Or if you want FAWE to stop reading as soon as it finds what you want:
+// streamer.readQuick();
+
 System.out.println("Dimensions are: " + dimensions);
 ```
 Classes using this API:
