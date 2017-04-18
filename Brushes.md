@@ -1,6 +1,7 @@
-FAWE changes a lot of how brushes are handled in WorldEdit. 
+FAWE has brush tools that allow you to build and draw from far away. When you enable a brush, it gets bound to your currently held item. You can have different tools bound to different items and up to two brushes bound to a single item.
+
 ### Equipping a brush:
-Bind to both:
+Bind to any click:
 `/br <brush>`        
 Equip it to right click:
 `/br primary <brush>`    
