@@ -7,6 +7,7 @@
 ### - [**`> Builds <`**](http://ci.athion.net/job/FastAsyncWorldEdit/)
 ### - [**`> Commands <`**](https://github.com/boy0001/FastAsyncWorldedit/wiki/Commands)
 ### - [**`> Permissions <`**](https://github.com/boy0001/FastAsyncWorldedit/wiki/Permissions)
+### - [**`> Tutorials <`**](https://github.com/boy0001/FastAsyncWorldedit/wiki/Tutorials)
 ### - [**`> Report Issue/Feature <`**](https://github.com/boy0001/FastAsyncWorldedit/issues/new)
 
 ## Supported platforms
