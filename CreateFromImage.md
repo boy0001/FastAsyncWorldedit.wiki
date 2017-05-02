@@ -2,8 +2,10 @@
 The CreateFromImage command is used to generate terrain from large heightmaps. Heightmaps can be generated using WorldMachine or found online. 
 
 Example: 
-[![CFI TEST](https://i.imgur.com/qUjm3hv.jpg)](https://www.youtube.com/watch?v=pPR-w6cRNTc)
-
+[![CFI TEST](https://i.imgur.com/qUjm3hv.jpg)](https://i.imgur.com/qUjm3hv.jpg)
+Videos: 
+ - https://www.youtube.com/watch?v=pPR-w6cRNTc
+ - https://www.youtube.com/watch?v=cJZk1GTig7A
 
 Dependencies:
  - PlotSquared (dev build) with `enabled-components.worlds` set to true
