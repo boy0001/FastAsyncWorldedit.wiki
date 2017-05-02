@@ -18,7 +18,7 @@ Dependencies:
 
 ## Starting
 To begin you need to either specify a heightmap to use (imgur link), or the dimensions you want.
- - Using a world: `/2 cfi <url>`
+ - Using a heightmap: `/2 cfi <url>`
  - Using a fixed size: `/2 cfi <width> <length>`
 
 Take a look at the commands below, when you are done, run either of the following:
