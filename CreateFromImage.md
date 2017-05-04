@@ -9,6 +9,7 @@ Videos:
 
 Dependencies:
  - PlotSquared (dev build) with `enabled-components.worlds` set to true
+ - Put any jars with textures you want (e.g. your `.minecraft/versions/<version>/<version>.jar`) in `FastAsyncWorldEdit/textures`
 
 ## Command Syntax     
  - `<arg>` - A required parameter     
