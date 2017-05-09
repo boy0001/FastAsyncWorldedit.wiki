@@ -49,7 +49,7 @@ $ gradlew build
  - [Web API](https://github.com/boy0001/FastAsyncWorldedit/wiki/Web-API)
 
 ### Extending features
- - [Adding Custom Masks](https://github.com/boy0001/FastAsyncWorldedit/wiki/Registering-Custom-Masks)
+ - [Adding Custom Masks, Patterns or Transforms](https://github.com/boy0001/FastAsyncWorldedit/wiki/Registering-Custom-Masks,-Patterns-and-Transforms)
  - [Adding Custom Brushes](https://github.com/boy0001/FastAsyncWorldedit/wiki/Registering-custom-brushes-or-commands)
 
 
