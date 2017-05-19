@@ -66,13 +66,11 @@ EditSession editSession = new EditSessionBuilder(world)
 String worldName = "world";
 File root = new File(worldName + File.separator + "region");
 MCAQueue queue = new MCAQueue(worldName, root, true);
-final LongAdder changes = new LongAdder();
-queue.filterWorld(new MCAFilter() {
+MCAFilterCounter counter = queue.filterWorld(new MCAFilterCounter() {
     @Override
-    public void applyBlock(int x, int y, int z, BaseBlock block) {
+    public void applyBlock(int x, int y, int z, BaseBlock block, MutableLong ignore) {
         if (block.getId() == 5) { // Change the id if it's 5
             block.setId(7);
-            changes.add(1);
         }
     }
 });
