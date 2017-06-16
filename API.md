@@ -48,10 +48,13 @@ $ gradlew build
 ### Web
  - [Web API](https://github.com/boy0001/FastAsyncWorldedit/wiki/Web-API)
 
+### Misc Utilities
+ - [Block and Biome colors](https://github.com/boy0001/FastAsyncWorldedit/wiki/TextureUtil-(block-and-biome-coloring))
+
 ### Extending features
  - [Adding Custom Masks, Patterns or Transforms](https://github.com/boy0001/FastAsyncWorldedit/wiki/Registering-Custom-Masks,-Patterns-and-Transforms)
- - [Adding Custom Brushes](https://github.com/boy0001/FastAsyncWorldedit/wiki/Registering-custom-brushes-or-commands)
-
+ - [Adding Custom Brushes or Commands](https://github.com/boy0001/FastAsyncWorldedit/wiki/Registering-custom-brushes-or-commands)
+ - [Adding Custom clipboard formats](https://github.com/boy0001/FastAsyncWorldedit/wiki/Clipboard-API)
 
 ## FaweAPI class:
 https://github.com/boy0001/FastAsyncWorldedit/blob/master/core/src/main/java/com/boydti/fawe/FaweAPI.java
