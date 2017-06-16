@@ -1,5 +1,5 @@
 ### Notes:    
- - Put any jars with textures you want (e.g. your .minecraft/versions/<version>/<version>.jar) in FastAsyncWorldEdit/textures    
+ - Put any jars with textures you want (e.g. your `.minecraft/versions/<version>/<version>.jar`) in FastAsyncWorldEdit/textures    
  - Colors are represented as the RGB(A) color integer, it can be obtained with Color#getRGB()    
     
 ### Constructors    
