@@ -37,6 +37,10 @@ Use the mouse wheel to change brush behavior
  - `/br scroll size`      
  - `/br scroll target`      
 
+### Resetting a brush
+Crouch (`shift`) and click to reset a brush.   
+This will for example, clear the clipboard of the copypaste brush, and reset the points in the spline brush.
+
 ### Visualize the brush
 With FAWE you can visualize how the brush will change blocks:
 `/br vis <0-2>`    
