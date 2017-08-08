@@ -1,5 +1,5 @@
 # `FastAsyncWorldEdit`
-> FAWE 是一款 WorldEdit 插件的附属插件，它改变了 WorldEdit 插件中大量核心类，彻底的改变了原插件的表现，为其增加了大量的新功能。
+> FAWE is an addon for WorldEdit that drastically improves its performance and adds a lot of new functionality by replacing most of the core classes.   
 
 ### - [**`> Installation <`**](https://github.com/boy0001/FastAsyncWorldedit/releases)
 ### - **`> Chat `**[`IRC`](http://webchat.esper.net/?nick=&channels=IntellectualCrafters&fg_color=000&fg_sec_color=000&bg_color=FFF)`|`[`Discord`](https://discord.gg/ngZCzbU)`|`[`Gitter`](https://gitter.im/PlotSquared/Lobby?utm_source=share-link&utm_medium=link&utm_campaign=share-link)` | `[`Spigot Forums`](https://www.spigotmc.org/threads/fast-async-worldedit.100104/)**` <`**
