@@ -18,6 +18,7 @@
  - `fawe.factions`
  - `fawe.plotsquared`
  - `fawe.plotsquared.member` - Allows members (`/plot add`) to WorldEdit
+ - `fawe.plotsquared.admin` - Allows worldediting in any plot (but not roads)    
  - `fawe.griefprevention`
  - `fawe.plotme`
  - `fawe.preciousstones`
