@@ -5,8 +5,8 @@
 You should always be using the latest version of FAWE, which should work on all versions. 
 FAWE will have the best performance on: `1.7.10`, `1.8.9`, `1.9.4`, `1.10.X`, `1.11.X`, `1.12.X` (where X is any number).
 
- - #### [`Download FAWE`](http://empcraft.com/latest.php?bukkit)
- - #### [`Download FAVS`](http://empcraft.com/latest.php?favs)
+ - #### [`Download FAWE`](http://empcraft.com/fawe/latest.php?bukkit)
+ - #### [`Download FAVS`](http://empcraft.com/fawe/latest.php?favs)
  - #### `WorldEdit or VoxelSniper will be automatically installed`
 
 > Builds are provided by Jenkins: http://ci.athion.net/job/FastAsyncWorldEdit/    
