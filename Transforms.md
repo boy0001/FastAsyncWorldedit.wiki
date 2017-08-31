@@ -23,4 +23,4 @@ Desc: Set the global mask
 Perm: `worldedit.brush.options.transform`    
 Desc: Set the brush mask (separate multiple masks by spaces ` ` or colons `:`)
 
-### [`>> See here for a list of transforms...`](https://github.com/boy0001/FastAsyncWorldedit/wiki/Commands#transform-commands-)
+### [`>> See here for a list of transforms...`](https://github.com/boy0001/FastAsyncWorldedit/wiki/Commands#transforms-edittop)
