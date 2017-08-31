@@ -27,4 +27,4 @@ Desc: Set the brush destination mask
 Perm: `worldedit.brush.options.mask`    
 Desc: Set the brush source mask
 
-### [`>> See here for the full list of masks...`](https://github.com/boy0001/FastAsyncWorldedit/wiki/Commands#mask-commands-)
+### [`>> See here for the full list of masks...`](https://github.com/boy0001/FastAsyncWorldedit/wiki/Commands#masks-edittop)
