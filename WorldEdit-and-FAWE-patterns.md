@@ -11,4 +11,4 @@ Use a comma (`,`) to randomly use a block from multiple patterns. For specific r
 #### Arguments
 Pattern arguments should be inside square brackets e.g. `#simplex[10][stone,wood]`
 
-### [`>> See here for a list of patterns...`](https://github.com/boy0001/FastAsyncWorldedit/wiki/Commands#pattern-commands-)
+### [`>> See here for a list of patterns...`](https://github.com/boy0001/FastAsyncWorldedit/wiki/Commands#patterns-edittop)
