@@ -26,9 +26,9 @@ To begin you need to either specify a heightmap to use, or the dimensions you wa
  - Using a heightmap: `/2 cfi <url>`
  - Or using a fixed size: `/2 cfi <width> <length>`
 
-Take a look at the commands below, when you are done, run either of the following:
- - `/2 cfi done` - to generate the world
- - `/2 cfi cancel` - cancel creation
+Do not run these yet, but when you are happy with your settings:
+ - `/2 cfi done` - Build the world
+ - `/2 cfi cancel` - Cancel creation
 
 ## Modifying the world
 ### The palette
