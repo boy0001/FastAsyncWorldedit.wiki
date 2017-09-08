@@ -6,6 +6,8 @@ Patterns are used in various commands when changing blocks. e.g. `//set <pattern
 ### Syntax
 #### Blocks
 Use the name or id of a block (e.g. `stone`). For more info see [this page on the block data syntax](http://wiki.sk89q.com/wiki/WorldEdit/Block_data_syntax)
+#### Inventory
+You can use `hand`, or e.g. `slot5` to use blocks from your inventory. 
 #### Multiple patterns
 Use a comma (`,`) to randomly use a block from multiple patterns. For specific ratios you can use `%` e.g. `80%stone,20%planks`
 #### Arguments
