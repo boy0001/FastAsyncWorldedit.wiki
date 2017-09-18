@@ -4,8 +4,7 @@ The CreateFromImage command is used to build terrain from large heightmaps. Heig
 Image: 
 [![CFI TEST](https://i.imgur.com/qUjm3hv.jpg)](https://i.imgur.com/qUjm3hv.jpg)
 Videos Tests: 
- - https://www.youtube.com/watch?v=pPR-w6cRNTc
- - https://www.youtube.com/watch?v=cJZk1GTig7A
+ - https://www.youtube.com/watch?v=w3dmA4RiCXY
 
 Dependencies:
  - PlotSquared (dev build) with `enabled-components.worlds` set to true
