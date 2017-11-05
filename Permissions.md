@@ -30,4 +30,4 @@
 
 ### Extended WorldEdit permissions:
  - `worldedit.schematic.load.other` (allow loading of schematics in the main schematics folder via ../ when per-player-schematics are enabled)
- - `worldedit.schematic.save.other` (allow asving of schematics in the main schematics folder via ../ when per-player-schematics are enabled)
+ - `worldedit.schematic.save.other` (allow saving of schematics in the main schematics folder via ../ when per-player-schematics are enabled)
