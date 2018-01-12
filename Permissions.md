@@ -27,6 +27,8 @@
  - `fawe.towny.*`
  - `fawe.worldguard`
  - `fawe.worldguard.member`
+ - `fawe.askyblock`
+ - `fawe.askyblock.member`
 
 ### Extended WorldEdit permissions:
  - `worldedit.schematic.load.other` (allow loading of schematics in the main schematics folder via ../ when per-player-schematics are enabled)
