@@ -2,7 +2,7 @@
 > FAWE is an addon for WorldEdit that drastically improves its performance and adds a lot of new functionality by replacing most of the core classes.   
 
 ### - [**`> Installation <`**](https://github.com/boy0001/FastAsyncWorldedit/releases)
-### - **`> Chat `**[`IRC`](http://webchat.esper.net/?nick=&channels=IntellectualCrafters&fg_color=000&fg_sec_color=000&bg_color=FFF)`|`[`Discord`](https://discord.gg/ngZCzbU)`|`[`Gitter`](https://gitter.im/PlotSquared/Lobby?utm_source=share-link&utm_medium=link&utm_campaign=share-link)` | `[`Spigot Forums`](https://www.spigotmc.org/threads/fast-async-worldedit.100104/)**` <`**
+### - **`> Chat `**[`Discord`](https://discord.gg/ngZCzbU)`|`[`Gitter`](https://gitter.im/PlotSquared/Lobby?utm_source=share-link&utm_medium=link&utm_campaign=share-link)` | `[`Spigot Forums`](https://www.spigotmc.org/threads/fast-async-worldedit.100104/)**` <`**
 ### - [**`> Source`**](https://github.com/boy0001/FastAsyncWorldedit)` | `[**`API <`**](https://github.com/boy0001/FastAsyncWorldedit/wiki/API)
 ### - [**`> Builds <`**](http://ci.athion.net/job/FastAsyncWorldEdit/)
 ### - [**`> Commands <`**](https://github.com/boy0001/FastAsyncWorldedit/wiki/Commands)
