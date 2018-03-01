@@ -20,7 +20,7 @@ TaskManager.IMP.async(new Runnable() {
     }
 });
 ```
-Source: https://github.com/boy0001/FastAsyncWorldedit/tree/master/bukkit0/src/main/java/com/boydti/fawe/bukkit/wrapper
+Source: https://github.com/boy0001/FastAsyncWorldedit/blob/master/bukkit/src/main/java/com/boydti/fawe/bukkit/wrapper/AsyncWorld.java#L66
 
 ### Notes on async performance
 https://github.com/boy0001/FastAsyncWorldedit/wiki/Notes-on-async-performance
