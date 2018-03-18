@@ -7,8 +7,8 @@ EditSession editSession = ClipboardFormat.SCHEMATIC.load(file).paste(world, posi
 #### Saving a schematic with FAWE
 ```Java
 File file = new File("mySchem.schematic");
-Vector bot = new Vector(0, 0, 0);
-Vector top = new Vector(50, 255, 50);
+Vector bot = new Vector(0, 0, 0); //MUST be a whole number eg integer
+Vector top = new Vector(50, 255, 50); //MUST be a whole number eg integer
 CuboidRegion region = new CuboidRegion(new BukkitWorld(world), bot, top);
 Schematic schem = new Schematic(region);
 schem.save(file, ClipboardFormat.SCHEMATIC);
