@@ -5,6 +5,9 @@ Image:
 [![CFI TEST](https://i.imgur.com/qUjm3hv.jpg)](https://i.imgur.com/qUjm3hv.jpg)
 Videos Tests: 
  - https://www.youtube.com/watch?v=w3dmA4RiCXY
+ - https://www.youtube.com/watch?v=BacYCJH8Hns (Requires MapManager)
+ - https://www.youtube.com/watch?v=8bssDIMThI4
+ - https://www.youtube.com/watch?v=jp1SjanWN70 (Requires ProtocolLib)
 
 Dependencies:
  - PlotSquared (dev build) with `enabled-components.worlds` set to true
