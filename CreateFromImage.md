@@ -44,7 +44,7 @@ Do not run these yet, but when you are happy with your settings:
  - This is enabled by default, randomization will add some random variation in the blocks used to closer match the provided image. 
  - If disabled, the closest block to the color will always be used. 
  - Randomization will allow [mixing biomes](https://i.imgur.com/ltqTDIJ.jpg) when coloring with biomes
-##### `//cfi paletteBlocks <block-list|#clipboard>`
+##### `//cfi paletteBlocks <mask|#clipboard>`
  - Allow only specific blocks to be used for coloring
  - `block-list` is a list of blocks e.g. stone,bedrock,wool
  - `#clipboard` will only use the blocks present in your clipboard.
