@@ -1,8 +1,9 @@
 ## Overview
 The CreateFromImage command is used to build terrain from large heightmaps. Heightmaps can be generated using software like [WorldMachine](http://www.world-machine.com/) and [GeoGlyph](http://www.quadspinner.com/geoglyph/) or found online. 
 
-Image: 
+### Examples (vanilla blocks): 
 [![CFI TEST](https://i.imgur.com/qUjm3hv.jpg)](https://i.imgur.com/qUjm3hv.jpg)
+[![Glass color](https://i.imgur.com/OtBqZm3.jpg)](https://i.imgur.com/OtBqZm3.jpg)
 Videos Tests: 
  - https://www.youtube.com/watch?v=w3dmA4RiCXY
  - https://www.youtube.com/watch?v=BacYCJH8Hns (Requires MapManager)
