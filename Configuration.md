@@ -78,23 +78,26 @@ The default configuration file is shown below.  Note that the initial config fil
 # These first 6 aren't configurable
 issues: "https://github.com/boy0001/FastAsyncWorldedit/issues"
 wiki: "https://github.com/boy0001/FastAsyncWorldedit/wiki/"
-date: "27 Aug 2017 14:00:00 GMT"
-build: "https://ci.athion.net/job/FastAsyncWorldEdit/<build>"
-commit: "https://github.com/boy0001/FastAsyncWorldedit/commit/<hash>"
-platform: "<platform>"
-# Options: de
+date: "24 Jun 2018 22:00:00 GMT"
+build: "https://ci.athion.net/job/FastAsyncWorldEdit/1138"
+commit: "https://github.com/boy0001/FastAsyncWorldedit/commit/4049014"
+platform: "bukkit"
+# Options: de, ru, tr
 # Create a PR to contribute a translation: https://github.com/boy0001/FastAsyncWorldedit/new/master/core/src/main/resources
 language: ''
-# Allow the plugin to update
-update: true
-# Send anonymous usage statistics to mcstats.org
+# Enable or disable automatic updates
+#  - true = update automatically in the background
+#  - confirm = prompt an admin to confirm each update
+#  - false = do not update the plugin
+update: "confirm"
+# Send anonymous usage statistics
 metrics: true
-# FAWE will skip chunks when there's not enough memory available
-prevent-crashes: false
 # Set true to enable WorldEdit restrictions per region (e.g. PlotSquared or WorldGuard).
 # To be allowed to WorldEdit in a region, users need the appropriate
 # fawe.<plugin>  permission. See the Permissions page for supported region plugins.
 region-restrictions: true
+# FAWE will skip chunks when there's not enough memory available
+prevent-crashes: false
 # FAWE will cancel non admin edits when memory consumption exceeds this %
 #  - Bypass with `/wea` or `//fast` or `fawe.bypass`
 #  - Disable with 100 or -1.
@@ -123,6 +126,8 @@ lighting:
   #  - 1 = Optimal (Relight changed light sources and changed blocks)
   #  - 2 = All (Slowly relight every blocks)
   mode: 1
+  # If existing lighting should be removed before relighting
+  remove-first: false
 
 # Generic tick limiter (not necessarily WorldEdit related, but useful to stop abuse)
 tick-limiter:
@@ -132,21 +137,28 @@ tick-limiter:
   interval: 20
   # Max falling blocks per interval (per chunk)
   falling: 64
-  # Max physics per interval (per chunk)
-  physics: 8192
+  # Max physics per interval (excluding redstone)
+  physics-ms: 10
   # Max item spawns per interval (per chunk)
   items: 256
+  # Whether fireworks can load chunks
+  #  - Fireworks usually travel vertically so do not load any chunks
+  #  - Horizontal fireworks can be hacked in to crash a server
+  fireworks-load-chunks: false
 
 web:
+  # Should download urls be shortened?
+  #  - Links are less secure as they could be brute forced
+  shorten-urls: false
   # The web interface for clipboards
   #  - All schematics are anonymous and private
   #  - Downloads can be deleted by the user
   #  - Supports clipboard uploads, downloads and saves
-  url: "http://empcraft.com/fawe/"
+  url: "https://empcraft.com/fawe/"
   # The web interface for assets
   #  - All schematics are organized and public
   #  - Assets can be searched, selected and downloaded
-  assets: "http://empcraft.com/assetpack/"
+  assets: "https://empcraft.com/assetpack/"
 
 extent:
   # Don't bug console when these plugins slow down WorldEdit operations
@@ -156,6 +168,8 @@ extent:
   debug: true
 
 # Experimental options, use at your own risk
+#  - UNSAFE = Can cause permanent damage to the server
+#  - SAFE = Can be buggy but unlikely to cause any damage
 experimental:
   # [UNSAFE] Directly modify the region files. (OBSOLETE - USE ANVIL COMMANDS)
   #  - IMPROPER USE CAN CAUSE WORLD CORRUPTION!
@@ -165,7 +179,16 @@ experimental:
   #  - Set your server view distance to 1 (spigot.yml, server.properties)
   #  - Based on tps and player movement
   #  - Please provide feedback
-  dynamic-chunk-rendering: false
+  dynamic-chunk-rendering: -1
+  # [SAFE] Allows brushes to be persistent
+  persistent-brushes: false
+  # [SAFE] Enable CUI without needing the mod installed (Requires ProtocolLib)
+  vanilla-cui: false
+  # Disable using native libraries
+  disable-natives: false
+  # [SAFE] Keep entities that are positioned in non-air blocks when editing an area
+  # Might cause client-side FPS lagg in some situations
+  keep-entities-in-blocks: false
 
 # This relates to how FAWE places chunks
 queue:
@@ -273,11 +296,13 @@ history:
 
 # Paths for various directories
 paths:
+  tokens: "tokens"
   # Put any minecraft or mod jars for FAWE to be aware of block textures
   textures: "textures"
   heightmap: "heightmap"
   history: "history"
   # Multiple servers can use the same clipboards
+  #  - Use a shared directory or NFS/Samba
   clipboard: "clipboard"
   # Each player has their own sub directory for schematics
   per-player-schematics: true
