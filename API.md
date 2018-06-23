@@ -33,7 +33,7 @@ dependencies {
 ```xml
 <!-- FAWE repository -->
 <repository>
-    <id>FAWE-repo</id>
+    <id>fawe-repo</id>
     <url>http://ci.athion.net/job/FastAsyncWorldEdit/ws/mvn/</url>
 </repository>
 
