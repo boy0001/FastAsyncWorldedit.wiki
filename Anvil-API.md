@@ -118,7 +118,7 @@ queue.filterWorld(new MCAFilter() {
         int distanceSquared = distanceX * distanceX + distanceZ * distanceZ;
         if (distanceSquared > radiusSquared) {
             // Delete this file since it's outside the radius
-            mca.close();
+            mca.close(ForkJoinPool.commonPool());
             mca.getFile().delete();
             return null;
         } else if (distanceSquared + 512 < radiusSquared) {
