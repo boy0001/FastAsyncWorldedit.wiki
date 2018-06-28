@@ -131,8 +131,8 @@ queue.filterWorld(new MCAFilter() {
 
     @Override
     public boolean appliesChunk(int cx, int cz) {
-        int distanceX = Math.abs((cx << 9) + 8) - 8;
-        int distanceZ = Math.abs((cz << 9) + 8) - 8;
+        int distanceX = Math.abs((cx << 4) + 8) - 8;
+        int distanceZ = Math.abs((cz << 4) + 8) - 8;
         int distanceSquared = distanceX * distanceX + distanceZ * distanceZ;
         if (distanceSquared > radiusSquared) {
             // Chunk is outside the radius
