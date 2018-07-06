@@ -8,6 +8,7 @@ With FAWE you can register your own brushes and commands:
  * @param aliases The aliases to give the command (or none)
  */
 FaweAPI.registerCommands(Object clazz, String... aliases);
+// Note: This is just an alias for `CommandManager.getInstance().registerCommands(...)`
 ```
 A snippet from the [`BrushCommands`](https://github.com/boy0001/FastAsyncWorldedit/blob/master/core/src/main/java/com/sk89q/worldedit/command/BrushCommands.java) class which registers the cylinder brush
 ```Java
@@ -70,5 +71,9 @@ By default these are the bindings available to you:
 
 To register a custom binding use `CommandManger.getInstance().getBuilder().addBinding(yourCustomBinding)`
 
+# Command Processing
+A command processor is used to process/transform a command class. For instance, `BrushCommands` returns a `BrushSettings` class, and the `BrushProcessor` (implements `CallableProcessor<BrushSettings>`) takes this brush, sets it for the player and sends them a message. 
+
+You can either implement `CallableProcessor<T>` in the command class you are registering (recommended) or pass it as an additional argument with `CommandManager.getInstance().getBuilder().registerMethodsAsCommands(...)`
 
 
