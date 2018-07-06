@@ -59,3 +59,16 @@ public class CylinderBrush implements Brush {
 }
 ```
 
+# Bindings
+The bindings are the types that can be used in your commands (e.g. int, Pattern, Vector etc)
+By default these are the bindings available to you:
+ - [WorldEditBinding](https://github.com/boy0001/FastAsyncWorldedit/blob/master/core/src/main/java/com/sk89q/worldedit/internal/command/WorldEditBinding.java)
+ - [FawePrimitiveBinding](https://github.com/boy0001/FastAsyncWorldedit/blob/master/core/src/main/java/com/boydti/fawe/command/FawePrimitiveBinding.java)
+ - [FaweBinding](https://github.com/boy0001/FastAsyncWorldedit/blob/master/core/src/main/java/com/boydti/fawe/command/FaweBinding.java)
+ - [MaskBinding](https://github.com/boy0001/FastAsyncWorldedit/blob/master/core/src/main/java/com/boydti/fawe/command/MaskBinding.java)
+ - [PatternBinding](https://github.com/boy0001/FastAsyncWorldedit/blob/master/core/src/main/java/com/boydti/fawe/command/PatternBinding.java)
+
+To register a custom binding use `CommandManger.getInstance().getBuilder().addBinding(yourCustomBinding)`
+
+
+
