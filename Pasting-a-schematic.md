@@ -14,7 +14,7 @@ Schematic schem = new Schematic(region);
 schem.save(file, ClipboardFormat.SCHEMATIC);
 ```
 
-#### Pasting a schematic without FAWE
+#### Pasting a schematic without FAWE (1.7 -> 1.12)
 ```Java
 File file = new File("myFile"); // The schematic file
 Vector to = new Vector(0, 0, 0); // Where you want to paste
@@ -32,7 +32,7 @@ AffineTransform transform = new AffineTransform();
 //    extent = new BlockTransformExtent(clipboard, transform, worldData.getBlockRegistry());
 //}
 
-ForwardExtentCopy copy = new ForwardExtentCopy(extent, clipboard.getRegion(), clipboard.getOrigin(), extent, to);
+ForwardExtentCopy copy = new ForwardExtentCopy(clipboard, clipboard.getRegion(), clipboard.getOrigin(), extent, to);
 if (!transform.isIdentity()) copy.setTransform(transform);
 if (ignoreAirBlocks) {
     copy.setSourceMask(new ExistingBlockMask(clipboard));
