@@ -578,19 +578,19 @@ Click on a category to go to the list of commands, or `More Info` for detailed d
 
 ---
 
-#### `/snapshotlist [num]`
+#### `/snapshot list [num]`
 **Perm**: `worldedit.snapshots.list`    
 **Desc**: List snapshots    
-#### `/snapshotafter <date>`
+#### `/snapshot after <date>`
 **Perm**: `worldedit.snapshots.restore`    
 **Desc**: Choose the nearest snapshot after a date    
-#### `/snapshotbefore <date>`
+#### `/snapshot before <date>`
 **Perm**: `worldedit.snapshots.restore`    
 **Desc**: Choose the nearest snapshot before a date    
-#### `/snapshotuse <snapshot>`
+#### `/snapshot use <snapshot>`
 **Perm**: `worldedit.snapshots.restore`    
 **Desc**: Choose a snapshot to use    
-#### `/snapshotsel <index>`
+#### `/snapshot sel <index>`
 **Perm**: `worldedit.snapshots.restore`    
 **Desc**: Choose the snapshot based on the list id    
 
