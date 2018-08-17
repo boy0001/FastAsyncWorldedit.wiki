@@ -139,7 +139,7 @@ Click on a category to go to the list of commands, or `More Info` for detailed d
 **Perm**: `worldedit.extinguish`    
 **Desc**: Extinguish nearby fire    
 #### `//gui `
-**Desc**: Open the GUI    
+**Desc**: Opens the GUI. Works only on Pocket Edition     
 
 ---
 
