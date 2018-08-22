@@ -5,6 +5,7 @@
 ## Introduction
  - JavaScript can be used to register commands, patterns, masks, and brushes
  - Scripts should be placed in `plugins/FastAsyncWorldEdit/commands` (can be configured in the `config.yml`)
+ - Use `/fawe reload` to reload the scripts.
 
 #### Creating normal commands
 Create a new `.js` file in `commands/`, or `commands/<alias>/`
