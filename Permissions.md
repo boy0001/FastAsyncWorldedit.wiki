@@ -24,6 +24,7 @@
  - `fawe.preciousstones`
  - `fawe.residence`
  - `fawe.towny`
+ - `fawe.towny.member`
  - `fawe.towny.*`
  - `fawe.worldguard`
  - `fawe.worldguard.member`
