@@ -24,7 +24,7 @@ WorldData worldData = weWorld.getWorldData();
 Clipboard clipboard = ClipboardFormat.SCHEMATIC.getReader(new FileInputStream(file)).read(worldData);
 Region region = clipboard.getRegion();
 
-Extent extent = WorldEdit.getInstance().getEditSessionFactory().getEditSession(weWorld, -1);
+EditSession extent = WorldEdit.getInstance().getEditSessionFactory().getEditSession(weWorld, -1);
 AffineTransform transform = new AffineTransform();
 
 //{ // Uncomment this if you want to rotate the schematic
@@ -38,4 +38,5 @@ if (ignoreAirBlocks) {
     copy.setSourceMask(new ExistingBlockMask(clipboard));
 }
 Operations.completeLegacy(copy);
+extent.flushQueue();
 ```
