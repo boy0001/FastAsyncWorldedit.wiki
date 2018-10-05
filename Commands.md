@@ -139,7 +139,10 @@ Click on a category to go to the list of commands, or `More Info` for detailed d
 **Perm**: `worldedit.extinguish`    
 **Desc**: Extinguish nearby fire    
 #### `//gui `
-**Desc**: Opens the GUI. Works only on Pocket Edition     
+**Desc**: Opens the GUI. Works only on Pocket Edition
+#### `/heightmapinterface`   
+**Perm**: `fawe.admin`  
+**Desct**: Generates the heightmap interface
 
 ---
 
