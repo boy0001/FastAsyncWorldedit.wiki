@@ -71,7 +71,9 @@ Click on a category to go to the list of commands, or `More Info` for detailed d
 **Perm**: `worldedit.debugpaste`    
 **Desc**: Upload debug information to hastebin.com    
 #### `/we tz [timezone]`
-**Desc**: Set your timezone for snapshots    
+**Desc**: Set your timezone for snapshots
+#### `we update` 
+**Desc**: Updates the plugin and restarts the server to apply the changes
 
 ---
 
