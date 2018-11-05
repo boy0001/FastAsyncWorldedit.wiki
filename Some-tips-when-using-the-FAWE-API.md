@@ -42,7 +42,7 @@ editSession.setBlocks(region, block);
 
 ### 4. Use the Sets/Collections that come with FAWE
 ```Java
-// Niave approach: Storing individual positions
+// Naive approach: Storing individual positions
 Set<Vector> positions = new HashSet<>(); // Then store some block positions here
 
 // Good approach:
