@@ -10,15 +10,15 @@
 ### - [**`> Report Issue/Feature <`**](https://github.com/boy0001/FastAsyncWorldedit/issues/new)
 
 ## Supported platforms
-> PC: SP/MP, MCPE: MP
 
  - CraftBukkit
  - Spigot
  - Paper
- - Thermos
  - Forge
  - Sponge
+### Legacy
  - Nukkit
+ - Thermos
 
 ## Region restrictions:
 > The following plugins are supported:
@@ -31,7 +31,6 @@
  - Residence
  - Regios
  - PlotSquared
- - PlotMe
 
 > Disable in the config, or bypass with `/wea` or `fawe.bypass`
 
@@ -46,4 +45,4 @@
 > It is safe to give normal players access to FAWE rollback. To bypass logging use `//fast`
 
 ## Metrics
-[![IMAGE ALT TEXT](http://i.mcstats.org/FastAsyncWorldEdit/Global+Statistics.borderless.png)](http://www.mcstats.org/plugin/FastAsyncWorldEdit)
+ - [bStats](https://bstats.org/plugin/bukkit/FastAsyncWorldEdit)
