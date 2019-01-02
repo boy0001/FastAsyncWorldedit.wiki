@@ -16,7 +16,7 @@
  - Paper
  - Forge
  - Sponge
-### Legacy
+### Legacy, currently unsupported
  - Nukkit
  - Thermos
 
