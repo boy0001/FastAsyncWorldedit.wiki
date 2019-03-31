@@ -5,8 +5,8 @@
 You should always be using the latest version of FAWE, which should work on all versions. 
 FAWE will have the best performance on: `1.7.10`, `1.8.9`, `1.9.4`, `1.10.X`, `1.11.X`, `1.12.X` (where X is any number).
 
- - #### [`Download FAWE`](http://empcraft.com/fawe/latest.php?bukkit)
- - #### [`Download FAVS`](http://empcraft.com/fawe/latest.php?favs)
+ - #### [`Download FAWE`](https://incendo.org/download)
+ - #### [`Download FAVS`](https://incendo.org/download)
  - #### `WorldEdit or VoxelSniper will be automatically installed`
 
 > Builds are provided by Jenkins: http://ci.athion.net/job/FastAsyncWorldEdit/    
@@ -26,4 +26,4 @@ _(For all platforms e.g. Thermos, [see here](https://github.com/boy0001/FastAsyn
 [![Discord](https://discordapp.com/assets/fc0b01fe10a0b8c602fb0106d8189d9b.png)](https://discord.gg/ngZCzbU)
 
 ### 5. If you want to show your appreciation, donations or a constructive [review](https://www.spigotmc.org/resources/13932/) are always welcome:
-[![Donate](https://i.imgur.com/NAvxsjS.png)](https://www.paypal.me/Empire92/10)
+[![Donate](https://i.imgur.com/NAvxsjS.png)](https://www.paypal.me/Sauilitired)
