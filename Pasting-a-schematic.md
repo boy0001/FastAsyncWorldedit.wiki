@@ -1,7 +1,7 @@
 #### Pasting a schematic with FAWE
 ```Java
 boolean allowUndo = true;
-EditSession editSession = ClipboardFormat.findByFile(file).load(file).paste(world, position, allowUndo, !noAir, (Transform) null);
+EditSession editSession = ClipboardFormats.findByFile(file).load(file).paste(world, position, allowUndo, !noAir, (Transform) null);
 ```
 
 #### Saving a schematic with FAWE
