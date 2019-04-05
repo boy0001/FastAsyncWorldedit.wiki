@@ -50,7 +50,7 @@ dependencies {
 
 ## 1.13 and higher
 
-**Repository**: ``https://ci.athion.net/job/FAWE-1.13/ws/mvn``  
+**Repository**: ``https://ci.athion.net/job/FastAsyncWorldEdit-1.13/ws/mvn``  
 **Dependency**: ``com.boydti:fawe-api:<version>`` or ``com.boydti:fawe-api:latest``  
 
 ## Gradle
