@@ -59,7 +59,7 @@ dependencies {
 repositories {
     // ...
     maven {
-        url 'https://ci.athion.net/job/FAWE-1.13/ws/mvn'
+        url 'https://ci.athion.net/job/FastAsyncWorldEdit-1.13/ws/mvn'
     }
 }
 
@@ -74,7 +74,7 @@ dependencies {
 <!-- FAWE repository -->
 <repository>
     <id>fawe-repo</id>
-    <url>https://ci.athion.net/job/FAWE-1.13/ws/mvn</url>
+    <url>https://ci.athion.net/job/FastAsyncWorldEdit-1.13/ws/mvn</url>
 </repository>
 
 <!-- FAWE API -->
