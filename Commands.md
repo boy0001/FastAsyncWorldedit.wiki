@@ -601,7 +601,7 @@ Click on a category to go to the list of commands, or `More Info` for detailed d
 ---
 
 ### **Snapshot Util Commands** `[`[`edit`](https://github.com/boy0001/FastAsyncWorldedit/edit/master/core/src/main/java/com/sk89q/worldedit/command/SnapshotUtilCommands.java)`|`[`top`](#overview)`]`
-> ([More Info](http://wiki.sk89q.com/wiki/WorldEdit/Snapshots))    
+> ([More Info](https://worldedit.readthedocs.io/en/latest/usage/snapshots/))    
 
 ---
 
