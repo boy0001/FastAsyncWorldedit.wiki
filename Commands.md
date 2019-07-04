@@ -28,7 +28,6 @@ Click on a category to go to the list of commands, or `More Info` for detailed d
  - [`Super Pickaxe Commands`](#super-pickaxe-commands-edittop)  (Super-pickaxe commands: [More Info](https://goo.gl/aBtGHo))
  - [`Navigation Commands`](#navigation-commands-edittop)  (Commands for moving the player around: [More Info](https://goo.gl/uQTUiT))
  - [`Snapshot Commands`](#snapshot-commands-edittop)  (List, load and view information related to snapshots)
- - [`Snapshot Util Commands`](#snapshot-util-commands-edittop)  ([More Info](http://wiki.sk89q.com/wiki/WorldEdit/Snapshots))
  - [`Scripting Commands`](#scripting-commands-edittop)  (Run craftscripts: [More Info](https://goo.gl/dHDxLG))
  - [`Chunk Commands`](#chunk-commands-edittop)  ([legacy] Inspect chunks: [More Info](http://wiki.sk89q.com/wiki/WorldEdit/Chunk_tools))
  - [`Options Commands`](#options-commands-edittop)  (Player toggles, settings and item info)
