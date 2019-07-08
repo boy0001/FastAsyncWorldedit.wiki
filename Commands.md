@@ -677,7 +677,7 @@ Click on a category to go to the list of commands, or `More Info` for detailed d
 - Target Public Range
 - Forward Point Pitch
 - Target Point Height
-- Target Face Range
+- Target Face Range <br>
 **Desc**: Toggle between different target modes    
 #### `/size [pattern]`
 **Perm**: `worldedit.brush.options.size`    
