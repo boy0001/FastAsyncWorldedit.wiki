@@ -28,7 +28,7 @@ EditSession extent = WorldEdit.getInstance().getEditSessionFactory().getEditSess
 AffineTransform transform = new AffineTransform();
 
 //{ // Uncomment this if you want to rotate the schematic
-//    transform = transform.rotateY(90); // E.g. rotate 90
+//    transform = transform.rotateY(90); // E.g. Rotate 90
 //    extent = new BlockTransformExtent(clipboard, transform, worldData.getBlockRegistry());
 //}
 
