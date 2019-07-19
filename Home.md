@@ -4,7 +4,7 @@
 ### - [**`> Installation <`**](https://github.com/boy0001/FastAsyncWorldedit/releases)
 ### - **`> Chat`**[`Discord`](https://discord.gg/ngZCzbU)`|`[`Spigot Forums`](https://www.spigotmc.org/threads/fast-async-worldedit.100104/)**` <`**
 ### - [**`> Source`**](https://github.com/boy0001/FastAsyncWorldedit)` | `[**`API <`**](https://github.com/boy0001/FastAsyncWorldedit/wiki/API)
-### - [**`> Builds <`**](http://ci.athion.net/job/FastAsyncWorldEdit/)
+### - [**`> Builds <`**](https://ci.athion.net/job/FastAsyncWorldEdit/)
 ### - [**`> Commands <`**](https://github.com/boy0001/FastAsyncWorldedit/wiki/Commands)
 ### - [**`> Permissions <`**](https://github.com/boy0001/FastAsyncWorldedit/wiki/Permissions)
 ### - [**`> Report Issue/Feature <`**](https://github.com/boy0001/FastAsyncWorldedit/issues/new)
