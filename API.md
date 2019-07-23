@@ -56,7 +56,7 @@ $ gradlew build
 <!-- FAWE repository -->
 <repository>
     <id>fawe-repo</id>
-    <url>https://ci.athion.net/job/FastAsyncWorldEdit-1.13/ws/mvn</url>
+    <url>https://ci.athion.net/job/FastAsyncWorldEdit-Breaking/ws/mvn</url>
 </repository>
 
 <!-- FAWE API -->
@@ -72,7 +72,7 @@ $ gradlew build
 ```gradle
 // FAWE repository
 repositories {
-    maven { url 'https://ci.athion.net/job/FastAsyncWorldEdit-1.13/ws/mvn'
+    maven { url 'https://ci.athion.net/job/FastAsyncWorldEdit-Breaking/ws/mvn'
     }
 }
 
