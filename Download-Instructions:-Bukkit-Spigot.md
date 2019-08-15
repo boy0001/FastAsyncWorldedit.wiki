@@ -26,4 +26,4 @@ _(For all platforms e.g. Thermos, [see here](https://github.com/boy0001/FastAsyn
 [![Discord](https://discordapp.com/assets/fc0b01fe10a0b8c602fb0106d8189d9b.png)](https://discord.gg/ngZCzbU)
 
 ### 5. If you want to show your appreciation, donations or a constructive [review](https://www.spigotmc.org/resources/13932/) are always welcome:
-[![Donate](https://i.imgur.com/NAvxsjS.png)](https://www.paypal.me/Sauilitired)
+[![Donate](https://i.imgur.com/NAvxsjS.png)](https://www.paypal.me/alexanderbrandes)
