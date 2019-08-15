@@ -1,3 +1,4 @@
+# This Wiki is for Legacy Verisons ( 1.8 - 1.12.2). Check here for 1.13+ versions: https://github.com/IntellectualSites/FastAsyncWorldEdit-1.13/wiki
 # `FastAsyncWorldEdit`
 > FAWE is an addon for WorldEdit that drastically improves its performance and adds a lot of new functionality by replacing most of the core classes.   
 
