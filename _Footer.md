@@ -1,0 +1,1 @@
+# This wiki is outdated, move to https://wiki.intellectualsites.com/FastAsyncWorldEdit
