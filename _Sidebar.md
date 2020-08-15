@@ -1,0 +1,1 @@
+https://wiki.intellectualsites.com/en/FastAsyncWorldEdit/
