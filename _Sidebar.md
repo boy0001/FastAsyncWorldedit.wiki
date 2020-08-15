@@ -1,1 +1,1 @@
-https://wiki.intellectualsites.com/en/FastAsyncWorldEdit/
+This Wiki is for Legacy Versions (1.8 - 1.12.2). Check here for 1.13+ versions: https://wiki.intellectualsites.com/en/FastAsyncWorldEdit/
