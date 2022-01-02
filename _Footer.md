@@ -1,1 +1,1 @@
-# This wiki is outdated, move to https://wiki.intellectualsites.com/FastAsyncWorldEdit
+# This wiki is outdated, move to https://github.com/IntellectualSites/FastAsyncWorldEdit-Documentation/
